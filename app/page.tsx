@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { Aperture, ArrowDown, BrainCircuit, Camera, Mail, MapPin, Phone, Sparkles } from "lucide-react";
+import { ArrowDown, BrainCircuit, Camera, Mail, MapPin, Phone, Sparkles } from "lucide-react";
 import assignmentsData from "@/data/assignments.json";
 import profileData from "@/data/profile.json";
+import conclusionData from "@/data/conclusion.json";
 import type { Assignment, Profile } from "@/lib/types";
 import { asset } from "@/lib/site";
 import SiteHeader from "@/components/SiteHeader";
@@ -9,6 +10,7 @@ import AssignmentCard from "@/components/AssignmentCard";
 
 const assignments = assignmentsData as Assignment[];
 const profile = profileData as Profile;
+const conclusion = conclusionData as { title: string; text: string }[];
 
 export default function Home() {
   return (
@@ -21,7 +23,7 @@ export default function Home() {
           <span>SPRACHE</span><i /><span>TECHNIK</span><i /><span>ETHIK</span>
         </div>
         <h1 data-reveal>
-          <span>Digitales Portfolio</span>
+          <span>Digital Portfolio</span>
           Trình Phương Anh
         </h1>
         <p className="hero__lead" data-reveal>{profile.introduction}</p>
@@ -44,8 +46,7 @@ export default function Home() {
         </div>
 
         <div className="hero__quote" data-reveal>
-          <Aperture size={20} />
-          <blockquote>“{profile.quote}”</blockquote>
+          <blockquote lang="de">„{profile.quote}“</blockquote>
           <p>{profile.quoteMeaning}</p>
         </div>
       </section>
@@ -95,16 +96,17 @@ export default function Home() {
       <section className="closing-section">
         <div className="section-label" data-reveal><span>03</span><p>TỔNG KẾT</p></div>
         <div className="closing-grid">
-          <div data-reveal>
+          <div className="closing-heading" data-reveal>
             <p className="eyebrow">DIGITAL STUDY ARCHIVE</p>
-            <h2>Tự học, công nghệ và trách nhiệm học thuật.</h2>
+            <h2>Tổng kết hành trình.</h2>
           </div>
-          <div className="skill-contact-sheet" data-reveal>
-            {assignments.map((assignment) => (
-              <div key={assignment.slug}>
-                <b>0{assignment.number}</b>
-                <span>{assignment.title}</span>
-              </div>
+          <div className="closing-cards">
+            {conclusion.map((item, index) => (
+              <article key={item.title} data-reveal>
+                <b>{String(index + 1).padStart(2, "0")}</b>
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+              </article>
             ))}
           </div>
         </div>

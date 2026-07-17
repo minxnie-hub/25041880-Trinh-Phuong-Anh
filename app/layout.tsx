@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import MotionShell from "@/components/MotionShell";
+import { asset } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Trình Phương Anh | Portfolio Công nghệ số & AI",
@@ -11,6 +12,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="vi">
       <body>
+        <div
+          className="site-background"
+          style={{ backgroundImage: `url(${asset("/assets/site-background.png")})` }}
+          aria-hidden="true"
+        />
         <MotionShell />
         {children}
       </body>

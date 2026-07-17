@@ -235,7 +235,8 @@
       }
     ],
     "imageCount": 12,
-    "available": true
+    "available": true,
+    "coverImage": "/assets/covers/b1.jpg"
   },
   {
     "slug": "bai-2",
@@ -685,7 +686,7 @@
     ],
     "imageCount": 0,
     "available": true,
-    "coverImage": "/assets/assignments/bai-2/cover.png"
+    "coverImage": "/assets/covers/b2.jpg"
   },
   {
     "slug": "bai-3",
@@ -1366,7 +1367,8 @@
       }
     ],
     "imageCount": 14,
-    "available": true
+    "available": true,
+    "coverImage": "/assets/covers/b3.jpg"
   },
   {
     "slug": "bai-4",
@@ -1788,7 +1790,8 @@
       }
     ],
     "imageCount": 12,
-    "available": true
+    "available": true,
+    "coverImage": "/assets/covers/b4.jpg"
   },
   {
     "slug": "bai-5",
@@ -1798,7 +1801,7 @@
     "blocks": [
       {
         "type": "paragraph",
-        "text": "Trịnh Phương Anh",
+        "text": "Trình Phương Anh",
         "style": "Author",
         "isList": false,
         "level": null,
@@ -2720,7 +2723,7 @@
     ],
     "imageCount": 5,
     "available": true,
-    "coverImage": "/assets/assignments/bai-5/05-final-infographic.png"
+    "coverImage": "/assets/covers/b5.jpg"
   },
   {
     "slug": "bai-6",
@@ -3150,6 +3153,7 @@
       }
     ],
     "imageCount": 4,
-    "available": true
+    "available": true,
+    "coverImage": "/assets/covers/b6.jpg"
   }
 ]
