@@ -30,7 +30,15 @@
       },
       {
         "type": "paragraph",
-        "text": "2.     Truy cập ổ đĩa/thư mục: Ở cột bên trái, nhấp vào This PC, sau đó nhấp đúp vào một ổ đĩa không phải ổ hệ thống (ví dụ: ổ D: hoặc E:). Nếu chỉ có ổ C:, hãy vào thư mục Documents.",
+        "text": "2.     Truy cập ổ đĩa/thư mục:",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Ở cột bên trái, nhấp vào This PC, sau đó nhấp đúp vào một ổ đĩa không phải ổ hệ thống (ví dụ: ổ D: hoặc E:). Nếu chỉ có ổ C:, hãy vào thư mục Documents.",
         "style": "normal",
         "isList": false,
         "level": null,
@@ -220,7 +228,15 @@
       },
       {
         "type": "paragraph",
-        "text": "12. Khôi phục từ Thùng rác (Tùy chọn): Tìm biểu tượng Recycle Bin trên màn hình nền, nhấp đúp để mở. Tìm tệp GhiChuQuanTrong.txt đã xóa, nhấp chuột phải vào nó và chọn Restore. Tệp sẽ quay trở lại vị trí ban đầu.",
+        "text": "12. Khôi phục từ Thùng rác (Tùy chọn):",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Tìm biểu tượng Recycle Bin trên màn hình nền, nhấp đúp để mở. Tìm tệp GhiChuQuanTrong.txt đã xóa, nhấp chuột phải vào nó và chọn Restore. Tệp sẽ quay trở lại vị trí ban đầu.",
         "style": "normal",
         "isList": false,
         "level": null,
@@ -545,7 +561,7 @@
             "Phân tích lỗi (Error Analysis)",
             "10.63023/2525-2445/jfs.ulis.5249.",
             "2024 - rất mới, rất sát với thực tế",
-            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại ULIS- VNU, bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+            "Rất cao"
           ],
           [
             "2\n\n",
@@ -555,7 +571,7 @@
             "Phân tích đối chiếu",
             "10.22144/ctu.jvn.2021.130.",
             "2021 - khá mới",
-            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại Đại Học Cần Thơ, được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+            "Rất cao"
           ],
           [
             "3",
@@ -565,7 +581,7 @@
             "Thực nghiệm sư phạm",
             "10.63023/2525-2445/jfs.ulis.5139.",
             "2023 - khá mới",
-            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại ULIS- VNU, bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học\n"
+            "Rất cao"
           ],
           [
             "4",
@@ -575,7 +591,7 @@
             "Khảo sát thực tế",
             "10.25073/2525-2445/vnufs.4680\n",
             "2021 - khá mới",
-            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại ULIS- VNU, bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+            "Rất cao"
           ],
           [
             "5",
@@ -585,7 +601,7 @@
             "Phân tích đối chiếu",
             "10.63023/2525-2445/jfs.ulis.5140",
             "2023 - khá mới",
-            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại ULIS- VNU, bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+            "Rất cao"
           ],
           [
             "6",
@@ -595,7 +611,7 @@
             "Phân tích đối chiếu",
             "https://en.ulis.vnu.edu.vn/blog/archives/vol-36-no-5-2020/\n",
             "2020 - mới",
-            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại ULIS- VNU, bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+            "Rất cao"
           ],
           [
             "7",
@@ -605,7 +621,7 @@
             "Khảo sát và điều tra",
             "https://hdujs.edu.vn/index.php/hdujs/article/view/172\n",
             "2024 - mới",
-            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại Đại học Hồng Đức , bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+            "Rất cao"
           ],
           [
             "8",
@@ -615,7 +631,7 @@
             "Đối chiếu dịch thuật",
             "https://vjol.info.vn/index.php/NCNN/article/view/29188\n",
             "2017 - hơi xa so với thực tế",
-            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại ULIS- VNU, bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+            "Rất cao"
           ],
           [
             "9",
@@ -624,8 +640,8 @@
             "VNU Journal of Foreign Studies",
             "Khảo sát, phân tích đối chiếu",
             " 10.63023/2525-2445/jfs.ulis.5373.",
-            "2025 - rất mới, rất tiệm cận với thực trạng hiện nay",
-            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại ULIS- VNU, bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+            "2025 - rất mới",
+            "Rất cao"
           ],
           [
             "10",
@@ -635,7 +651,7 @@
             "Phân tích đối chiếu",
             "10.63023/2525-2445/jfs.ulis.5250",
             "2024 - mới",
-            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại ULIS- VNU, bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+            "Rất cao"
           ],
           [
             "11",
@@ -645,7 +661,7 @@
             "Trải nghiệm cá nhân",
             "https://edubao.org/vi/blog/life-is-too-short-to-learn-german",
             "2022 - khá mới",
-            "Trung bình - tác giả là người chưa có độ uy tín, Cẩm nang Du học Edubao là một nguồn mở trên internet, bài viết chủ yếu dựa trên quan điểm và trải nghiệm cá nhân, không dựa trên bất kì tài liệu khoa học nào, dễ mang tính chủ quan, mức độ trích dẫn học thuật thấp, chỉ mang tính định hướng và chia sẻ"
+            "Trung bình - nguồn mở, dựa trên trải nghiệm cá nhân"
           ],
           [
             "12",
@@ -655,7 +671,7 @@
             "Góc nhìn của một tổ chức",
             "https://www.goethe.de/ins/vn/vi/kul/fok/zukunft/25134105.html",
             "2023 - khá mới",
-            "Khá uy tín - Tác giả là đội ngũ thuộc một tổ chức có uy tín tại Việt Nam, cơ quan xuất bản có uy tín trong ngành, bài viết được tổng hợp từ nhiều tài liệu khác nhau, gần như đều là tài liệu chính thống"
+            "Khá uy tín - tổ chức uy tín"
           ]
         ]
       },
@@ -2798,7 +2814,7 @@
       {
         "type": "paragraph",
         "text": "Nhiệm vụ lựa chọn: Chuẩn bị bài thuyết trình nói cá nhân cuối kì II Teil 2 (Sprechen - Teil 2) bằng tiếng Đức theo định dạng chuẩn đánh giá năng lực ngoại ngữ VNU-TESTS cho sinh viên năm nhất khoa Đức - ULIS.",
-        "style": "Heading 2",
+        "style": "normal",
         "isList": false,
         "level": null,
         "alignment": null
@@ -2806,7 +2822,7 @@
       {
         "type": "paragraph",
         "text": "Chủ đề bài thuyết trình: Sollte man öffentliche Verkehrsmittel oder private Fahrzeuge nutzen? ( Mọi người nên sử dụng phương tiện giao thông công cộng hay phương tiện cá nhân? )",
-        "style": "Heading 2",
+        "style": "normal",
         "isList": false,
         "level": null,
         "alignment": null
@@ -2830,7 +2846,7 @@
       {
         "type": "paragraph",
         "text": "Prompt 1 :\n\"Bạn là một giảng viên tiếng Đức tại Khoa Đức - ULIS, ĐHQGHN. Hãy giúp tôi lập dàn ý chi tiết cho bài thuyết trình Sprechen Teil 2 (độ dài khoảng 3 - 4 phút) về chủ đề: 'Sollte man öffentliche Verkehrsmittel oder private Fahrzeuge nutzen? '. Dàn ý cần chia rõ 5 phần theo cấu trúc chuẩn bài thi: Einleitung, Eigene Situation, Situation im Heimatland, Vor- und Nachteile, Eigene Meinung & Abschluss”",
-        "style": "Heading 4",
+        "style": "normal",
         "isList": true,
         "level": 0,
         "alignment": null
@@ -2838,7 +2854,7 @@
       {
         "type": "paragraph",
         "text": "Output của AI :\nAI cung cấp cấu trúc chi tiết bằng tiếng Đức kèm các mẫu câu chuyển ý quan trọng",
-        "style": "Heading 2",
+        "style": "normal",
         "isList": true,
         "level": 0,
         "alignment": null
@@ -2868,7 +2884,7 @@
       {
         "type": "paragraph",
         "text": "Prompt 2 (Yêu cầu tối ưu hóa từ vựng nâng cao):\n\"Hãy gợi ý cho tôi 10 từ vựng nâng cao (mức độ B1-B2) liên quan đến chủ đề giao thông đô thị và bảo vệ môi trường bằng tiếng Đức để tôi đưa vào bài nói. Viết rõ nghĩa tiếng Việt.\"",
-        "style": "Heading 2",
+        "style": "normal",
         "isList": true,
         "level": 0,
         "alignment": null
@@ -2876,7 +2892,7 @@
       {
         "type": "paragraph",
         "text": "Output của AI:",
-        "style": "Heading 2",
+        "style": "normal",
         "isList": true,
         "level": 0,
         "alignment": null
@@ -2884,7 +2900,7 @@
       {
         "type": "paragraph",
         "text": "\nAI cung cấp danh sách từ vựng hữu ích ",
-        "style": "Heading 2",
+        "style": "normal",
         "isList": false,
         "level": null,
         "alignment": null
@@ -2899,7 +2915,7 @@
       {
         "type": "paragraph",
         "text": "2. Đánh giá, Chỉnh sửa và Tích hợp đầu ra của AI",
-        "style": "Heading 2",
+        "style": "Heading 3",
         "isList": false,
         "level": null,
         "alignment": null
@@ -2907,7 +2923,7 @@
       {
         "type": "paragraph",
         "text": "Đầu ra của AI chỉ đóng vai trò là một \"bộ khung\" ngôn ngữ. Để hoàn thành bài nói đạt điểm cao tại Khoa Đức - ULIS, tôi đã tiến hành đánh giá và tự mình bổ sung và điều chỉnh.",
-        "style": "Heading 2",
+        "style": "normal",
         "isList": false,
         "level": null,
         "alignment": null
@@ -2915,7 +2931,7 @@
       {
         "type": "paragraph",
         "text": "Tích hợp trải nghiệm thực tế: AI gợi ý phần \"Trải nghiệm cá nhân\" một cách chung chung. Tôi đã tự viết lại phần này bằng trải nghiệm di chuyển thực tế hàng ngày của mình bằng tuyến xe buýt số 32 từ ngoại ô đến giảng đường ULIS trên đường Phạm Văn Đồng, Cầu Giấy để tạo tính chân thực cho bài nói.",
-        "style": "Heading 2",
+        "style": "normal",
         "isList": true,
         "level": 0,
         "alignment": null
@@ -2923,7 +2939,7 @@
       {
         "type": "paragraph",
         "text": "Chỉnh sửa lỗi diễn đạt: Một số câu trúc do AI gợi ý quá dài dòng và mang tính văn viết. Tôi đã chủ động rút ngắn, đơn giản hóa cấu trúc câu thành dạng văn nói để khi thuyết trình trước giảng viên được tự nhiên, trôi chảy.",
-        "style": "Heading 2",
+        "style": "normal",
         "isList": true,
         "level": 0,
         "alignment": null
@@ -2931,7 +2947,7 @@
       {
         "type": "paragraph",
         "text": "Luyện tập phát âm chủ động: Tôi dùng danh sách 10 từ vựng nâng cao của AI để tra cứu lại cách phát âm chuẩn trên từ điển nhằm đảm bảo không phát âm sai các từ khó khi thi nói trực tiếp.",
-        "style": "Heading 2",
+        "style": "normal",
         "isList": true,
         "level": 0,
         "alignment": null
@@ -2947,7 +2963,7 @@
       {
         "type": "paragraph",
         "text": "Để đảm bảo tinh thần liêm chính học thuật của sinh viên Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU), việc sử dụng AI được khai báo tường minh cuối bài viết. Tuyên bố về việc sử dụng AI :",
-        "style": "Heading 2",
+        "style": "normal",
         "isList": false,
         "level": null,
         "alignment": null
@@ -2955,7 +2971,7 @@
       {
         "type": "paragraph",
         "text": "Công cụ sử dụng: ChatGPT (mô hình GPT-4o).",
-        "style": "Heading 2",
+        "style": "normal",
         "isList": true,
         "level": 0,
         "alignment": null
@@ -2963,7 +2979,7 @@
       {
         "type": "paragraph",
         "text": "Phạm vi hỗ trợ: Gợi ý cấu trúc dàn ý bài thuyết trình nói (Sprechen - Teil 2) và cung cấp danh sách từ vựng học thuật chuyên ngành B1 (ngày thực hiện: 15/06/2026).",
-        "style": "Heading 2",
+        "style": "normal",
         "isList": true,
         "level": 0,
         "alignment": null
@@ -2971,7 +2987,7 @@
       {
         "type": "paragraph",
         "text": "Cam kết: Nội dung chi tiết phần trải nghiệm thực tế, các luận điểm cá nhân và quá trình luyện nói đều do sinh viên tự thực hiện độc lập 100%.",
-        "style": "Heading 2",
+        "style": "normal",
         "isList": true,
         "level": 0,
         "alignment": null
@@ -2995,7 +3011,7 @@
       {
         "type": "paragraph",
         "text": "Hỗ trợ hợp lý: AI hoạt động như một cộng sự hữu ích. Sinh viên dùng AI để giải thích các thuật toán phức tạp, sửa lỗi cú pháp tiếng Anh, gợi ý các hướng tiếp cận đề tài hoặc định dạng tài liệu tham khảo.",
-        "style": "Heading 3",
+        "style": "normal",
         "isList": true,
         "level": 0,
         "alignment": null
@@ -3003,7 +3019,7 @@
       {
         "type": "paragraph",
         "text": "Gian lận học thuật: Vượt qua ranh giới khi để AI viết thay toàn bộ bài làm rồi nộp trực tiếp; dùng các công cụ lách luật (AI rewriter) để thay đổi từ ngữ nhằm qua mặt hệ thống kiểm tra đạo văn DoIT/Turnitin; hoặc ngụy tạo kết quả nghiên cứu khoa học từ các mô hình học máy mà không thông qua thực nghiệm thực tế.",
-        "style": "Heading 3",
+        "style": "normal",
         "isList": true,
         "level": 0,
         "alignment": null
@@ -3019,7 +3035,7 @@
       {
         "type": "paragraph",
         "text": "Về mặt bản chất, dữ liệu đầu ra của AI là sự tổng hợp và dự đoán từ hàng triệu tài liệu có sẵn trên mạng internet. Việc sao chép trực tiếp câu chữ của AI không chỉ vi phạm liêm chính với nhà trường mà còn là hành vi \"đạo văn gián tiếp\" các tác giả gốc mà AI đã thu thập dữ liệu trái phép để huấn luyện. Hơn thế nữa, AI không được công nhận là một thực thể pháp lý nên không thể sở hữu bản quyền hay đứng tên tác giả. Do đó, sinh viên phải nắm vững cách trích dẫn nguồn công nghệ này một cách chuẩn xác theo quy định học thuật hiện hành.",
-        "style": "Heading 3",
+        "style": "normal",
         "isList": false,
         "level": null,
         "alignment": null
