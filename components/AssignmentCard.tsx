@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, Camera, FileText } from "lucide-react";
+import { ArrowUpRight, Camera, FileText, TableProperties } from "lucide-react";
 import type { Assignment } from "@/lib/types";
 import { asset } from "@/lib/site";
 
@@ -23,7 +23,13 @@ export default function AssignmentCard({ assignment }: { assignment: Assignment 
       <div className="assignment-card__body">
         <div className="assignment-card__meta">
           <span>BÀI {assignment.number}</span>
-          <span><Camera size={15} /> {assignment.imageCount} minh chứng</span>
+          {assignment.imageCount > 0 ? (
+            <span><Camera size={15} /> {assignment.imageCount} minh chứng</span>
+          ) : assignment.blocks.some((block) => block.type === "table") ? (
+            <span><TableProperties size={15} /> Bảng tổng hợp</span>
+          ) : (
+            <span><FileText size={15} /> Báo cáo học thuật</span>
+          )}
         </div>
         <h3>{assignment.title}</h3>
         {assignment.available ? (

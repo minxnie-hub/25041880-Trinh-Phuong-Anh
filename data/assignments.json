@@ -684,7 +684,8 @@
       }
     ],
     "imageCount": 0,
-    "available": true
+    "available": true,
+    "coverImage": "/assets/assignments/bai-2/cover.png"
   },
   {
     "slug": "bai-3",
