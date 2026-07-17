@@ -1,0 +1,3154 @@
+[
+  {
+    "slug": "bai-1",
+    "number": 1,
+    "title": "Thao tác cơ bản với tệp tin và thư mục",
+    "sourceFile": "b1.docx",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Thực hiện :",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "1.     Mở File Explorer: Nhấn tổ hợp phím Windows + E hoặc nhấp vào biểu tượng thư mục màu vàng trên thanh tác vụ.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-1/01.jpg",
+        "width": 941,
+        "height": 86,
+        "alt": "Minh chứng Thao tác cơ bản với tệp tin và thư mục - ảnh 1"
+      },
+      {
+        "type": "paragraph",
+        "text": "2.     Truy cập ổ đĩa/thư mục: Ở cột bên trái, nhấp vào This PC, sau đó nhấp đúp vào một ổ đĩa không phải ổ hệ thống (ví dụ: ổ D: hoặc E:). Nếu chỉ có ổ C:, hãy vào thư mục Documents.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-1/02.jpg",
+        "width": 271,
+        "height": 244,
+        "alt": "Minh chứng Thao tác cơ bản với tệp tin và thư mục - ảnh 2"
+      },
+      {
+        "type": "paragraph",
+        "text": "3.     Tạo thư mục mới: Nhấp chuột phải vào một khoảng trống -> chọn New -> Folder. Đặt tên thư mục là ThucHanh_hotensinhvien (ví dụ: ThucHanh_NguyenVanA). Nhấn Enter.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-1/03.jpg",
+        "width": 1140,
+        "height": 106,
+        "alt": "Minh chứng Thao tác cơ bản với tệp tin và thư mục - ảnh 3"
+      },
+      {
+        "type": "paragraph",
+        "text": "4.     Vào thư mục vừa tạo: Nhấp đúp vào thư mục ThucHanh_NguyenVanA.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-1/04.jpg",
+        "width": 1550,
+        "height": 453,
+        "alt": "Minh chứng Thao tác cơ bản với tệp tin và thư mục - ảnh 4"
+      },
+      {
+        "type": "paragraph",
+        "text": "5.     Tạo tệp tin văn bản: Nhấp chuột phải vào khoảng trống -> New -> Text Document. Đặt tên là GhiChu.txt. Nhấn Enter.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-1/05.jpg",
+        "width": 1108,
+        "height": 360,
+        "alt": "Minh chứng Thao tác cơ bản với tệp tin và thư mục - ảnh 5"
+      },
+      {
+        "type": "paragraph",
+        "text": "6.     Đổi tên tệp tin: Nhấp chuột phải vào tệp GhiChu.txt -> chọn Rename. Đổi tên thành GhiChuQuanTrong.txt. Nhấn Enter.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-1/06.jpg",
+        "width": 1186,
+        "height": 330,
+        "alt": "Minh chứng Thao tác cơ bản với tệp tin và thư mục - ảnh 6"
+      },
+      {
+        "type": "paragraph",
+        "text": "7.     Tạo thư mục con: Trong thư mục ThucHanh_NguyenVanA, nhấp chuột phải -> New -> Folder. Đặt tên là TaiLieu.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-1/07.jpg",
+        "width": 1131,
+        "height": 381,
+        "alt": "Minh chứng Thao tác cơ bản với tệp tin và thư mục - ảnh 7"
+      },
+      {
+        "type": "paragraph",
+        "text": "8.     Sao chép tệp tin (Copy & Paste):",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nhấp chuột phải vào tệp GhiChuQuanTrong.txt -> chọn Copy (hoặc chọn tệp rồi nhấn Ctrl + C).",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nhấp đúp vào thư mục TaiLieu, nhấp chuột phải vào khoảng trống bên trong -> chọn Paste (hoặc nhấn Ctrl + V). Bây giờ bạn có một bản sao của tệp trong thư mục TaiLieu",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-1/08.jpg",
+        "width": 1099,
+        "height": 331,
+        "alt": "Minh chứng Thao tác cơ bản với tệp tin và thư mục - ảnh 8"
+      },
+      {
+        "type": "paragraph",
+        "text": "9.     Di chuyển tệp tin (Cut & Paste):",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Quay lại thư mục ThucHanh_NguyenVanA. Tạo một tệp mới tên là DiChuyen.txt.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nhấp chuột phải vào tệp DiChuyen.txt -> chọn Cut (hoặc chọn tệp rồi nhấn Ctrl + X).",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nhấp đúp vào thư mục TaiLieu, nhấp chuột phải vào khoảng trống -> chọn Paste (hoặc nhấn Ctrl + V). Tệp gốc đã biến mất khỏi vị trí cũ và chỉ còn ở vị trí mới.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-1/09.jpg",
+        "width": 1181,
+        "height": 380,
+        "alt": "Minh chứng Thao tác cơ bản với tệp tin và thư mục - ảnh 9"
+      },
+      {
+        "type": "paragraph",
+        "text": "10. Xóa tệp tin: Trong thư mục TaiLieu, nhấp chuột phải vào tệp GhiChuQuanTrong.txt -> chọn Delete. Tệp sẽ được chuyển vào Thùng rác (Recycle Bin).",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-1/10.jpg",
+        "width": 1276,
+        "height": 497,
+        "alt": "Minh chứng Thao tác cơ bản với tệp tin và thư mục - ảnh 10"
+      },
+      {
+        "type": "paragraph",
+        "text": "11. Xóa vĩnh viễn: Chọn tệp DiChuyen.txt, nhấn giữ phím Shift và nhấn phím Delete. Một cảnh báo sẽ hiện ra. Nếu đồng ý, tệp sẽ bị xóa vĩnh viễn mà không qua Thùng rác.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-1/11.jpg",
+        "width": 1812,
+        "height": 1036,
+        "alt": "Minh chứng Thao tác cơ bản với tệp tin và thư mục - ảnh 11"
+      },
+      {
+        "type": "paragraph",
+        "text": "12. Khôi phục từ Thùng rác (Tùy chọn): Tìm biểu tượng Recycle Bin trên màn hình nền, nhấp đúp để mở. Tìm tệp GhiChuQuanTrong.txt đã xóa, nhấp chuột phải vào nó và chọn Restore. Tệp sẽ quay trở lại vị trí ban đầu.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-1/12.jpg",
+        "width": 841,
+        "height": 383,
+        "alt": "Minh chứng Thao tác cơ bản với tệp tin và thư mục - ảnh 12"
+      }
+    ],
+    "imageCount": 12,
+    "available": true
+  },
+  {
+    "slug": "bai-2",
+    "number": 2,
+    "title": "Tìm kiếm và đánh giá thông tin học thuật",
+    "sourceFile": "b2 BÁO CÁO TÌM KIẾM VÀ ĐÁNH GIÁ THÔNG TIN HỌC THUẬT _.docx",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "BÁO CÁO TÌM KIẾM VÀ ĐÁNH GIÁ THÔNG TIN HỌC THUẬT",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": "CENTER (1)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Chủ đề : Những khó khăn của sinh viên Việt Nam trong quá trình học tiếng Đức",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": "CENTER (1)"
+      },
+      {
+        "type": "paragraph",
+        "text": "I, MỞ ĐẦU",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Trong bối cảnh hội nhập quốc tế, tiếng Đức đang trở thành ngôn ngữ ngoại giao và kinh tế quan trọng. Tại Việt Nam, số lượng sinh viên theo học tiếng Đức để đi du học hoặc làm việc tăng mạnh. Tuy nhiên, do sự khác biệt đặc thù giữa hệ thống ngôn ngữ đơn lập (tiếng Việt) và ngôn ngữ biến hình (tiếng Đức), sinh viên gặp không ít rào cản. Báo cáo này tập trung tìm kiếm, đánh giá các nguồn tài liệu học thuật nhằm làm rõ những khó khăn chính về ngữ pháp, phát âm và tâm lý của người học.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "II, QUY TRÌNH THỰC HIỆN",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Để tránh sự nhiễu loạn thông tin từ các công cụ tìm kiếm phổ thông, quy trình tìm kiếm được thực hiện dựa trên các cơ sở dữ liệu (CSDL) học thuật uy tín với chiến lược từ khóa và bộ lọc chuyên sâu, Ưu tiên tài liệu có tính thực nghiệm, phương pháp nghiên cứu rõ ràng và được công bố trong vòng 5-10 năm trở lại đây, thực hiện tìm kiếm thông tin từ các nguồn sau : ",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Cơ sở dữ liệu học thuật (Google Scholar, Microsoft Academic, CSDL của thư viện trường)",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Tạp chí khoa học chuyên ngành ",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Sách chuyên khảo ",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Các nguồn mở trên internet ",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "III, KẾT QUẢ TỔNG HỢP THÔNG TIN",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": " Từ việc phân tích 12 nguồn tài liệu, báo cáo đúc kết ra các rào cản trong việc học tiếng Đức của sinh viên Việt Nam : ",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "1, Khó khăn trong việc biến đổi hình thái các từ loại",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Một đặc điểm của tiếng Đức là phải biến đổi đuôi tính từ, biến đổi các đại từ phù hợp với giống và cách. Theo khảo sát của cô Lê Thị Bích Thuỷ - giảng viên bộ môn thực hành tiếng khoa Ngôn Ngữ và Văn Hoá Đức, Trường Đại Học Ngoại Ngữ, Đại Học Quốc gia Hà Nội, lỗi xuất hiện trong 16 bài thi Viết ở trình độ B1 của sinh viên Khoa Ngôn ngữ và Văn hóa Đức, ULIS. Kết quả nghiên cứu chỉ ra rằng tỷ lệ mắc lỗi ở tính từ khá cao, chủ yếu do sinh viên không biến đổi hình thái hoặc biến đổi hình thái không đúng đuôi tính từ khi sử dụng tính từ làm định ngữ cho danh từ. Đối với động từ và danh từ, sinh viên mắc lỗi ở phạm trù Số nhiều nhất. Số lỗi mắc phải ở phạm trù Ngôi của động từ cũng không phải ít. Đối với đại từ, quán từ và danh từ, phạm trù Cách cũng gây không ít khó khăn cho sinh viên. ",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "2. Khó khăn trong việc tiếp thu hệ thống phát âm và ngữ điệu",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Khác với tiếng Việt là ngôn ngữ đơn lập và có thanh điệu, tiếng Đức sở hữu hệ thống ngữ âm phức tạp với các nguyên âm biến cách (Umlaut) như ä, ö, ü và các cụm phụ âm đứng liền nhau. Sinh viên Việt Nam thường gặp trở ngại lớn khi phát âm các âm cuối (Endung) như -st, -ch, -sch, dẫn đến việc nuốt âm hoặc phát âm không rõ chữ. Ngoài ra, việc xác định trọng âm của từ và ngữ điệu của câu cũng là một thách thức đáng kể. Theo Lihong (2022), rào cản về phát âm không chỉ gây khó khăn trong giao tiếp mà còn gián tiếp làm giảm khả năng nghe hiểu của người học, tạo ra vòng lặp tâm lý tự ti khi đối diện với người bản ngữ.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "3. Rào cản về cấu trúc ngữ pháp và tư duy ngôn ngữ",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Một trong những điểm gây \"ám ảnh\" nhất đối với người học tiếng Đức chính là cấu trúc câu linh hoạt nhưng lại cực kỳ nghiêm ngặt về vị trí động từ. Việc động từ phải đứng ở vị trí cuối câu trong các mệnh đề phụ (Nebensatz) hoặc sự đảo ngược vị trí chủ ngữ - động từ khi có trạng từ đứng đầu câu thường gây xung đột với tư duy \"xuôi\" của tiếng Việt. Nếu không có sự đối chiếu kỹ lưỡng giữa ngữ pháp tiếng Đức và tiếng Việt, sinh viên rất dễ mắc lỗi \"dịch nguyên từ\" (word-to-word), dẫn đến những cấu trúc câu sai lệch hoàn toàn về mặt ngữ pháp và ngữ nghĩa.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "4. Áp lực tâm lý và phương pháp tiếp cận tài liệu",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Cuối cùng, khó khăn của sinh viên còn đến từ phương pháp học tập và áp lực tâm lý. Việc quá chú trọng vào các quy tắc ngữ pháp biến hình khô khan dễ khiến người học cảm thấy quá tải và nản lòng. Quan điểm hiện đại của Goethe-Institut (2023) cho thấy việc học ngôn ngữ nên được tiếp cận theo hướng \"tạo khả năng\" thay vì chỉ tập trung vào giáo huấn lý thuyết. Khi sinh viên bị đặt vào môi trường học tập quá nặng về lý thuyết mà thiếu đi sự tương tác thực tế, khả năng phản xạ ngôn ngữ sẽ bị hạn chế, từ đó hình thành tâm lý sợ sai – một trong những rào cản lớn nhất trong việc chinh phục tiếng Đức.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "IV, DANH MỤC TÀI LIỆU THAM KHẢO (Theo định dạng Harvard)",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Le, T. B. T. (2024) “ERRORS IN USING INFLECTED ADJECTIVES IN GERMAN OF STUDENTS AT VNU UNIVERSITY OF LANGUAGES AND INTERNATIONAL STUDIES”, VNU Journal of Foreign Studies, 40(2), pp. 139–154. doi: 10.63023/2525-2445/jfs.ulis.5249.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Hiền, Đ. T. T. (2021) “ỨNG DỤNG CỦA NGÔN NGỮ HỌC KHỐI LIỆU TRONG NGHIÊN CỨU VÀ GIẢNG DẠY NGOẠI NGỮ QUA VÍ DỤ ĐỐI VỚI TIẾNG ĐỨC”, Tạp chí Khoa học Đại học Cần Thơ, 57(4), tr 215-222. doi: 10.22144/ctu.jvn.2021.130.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Le, H. A. (2023) “SOME TYPES OF ORAL LANGUAGE MEDIATION EXERCISES TO IMPROVE LANGUAGE REACTIONS FOR STUDENTS IN LEARNING GERMAN”, VNU Journal of Foreign Studies, 39(5), pp. 45–59. doi: 10.63023/2525-2445/jfs.ulis.5139.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": " Le, T. B. T. (2021) “TỪ LOẠI TIẾNG ĐỨC VÀ CÁC LỖI LIÊN QUAN CỦA SINH VIÊN KHOA NGÔN NGỮ VÀ VĂN HOÁ ĐỨC”, VNU Journal Of Foreign Studies, 37(5). doi:10.25073/2525-2445/vnufs.4680",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Dang, T. T. H. (2023) “ REFERENCES TO AUTHORS IN SCIENTIFIC TEXTS IN GERMAN AND VIETNAMESE”,  VNU Journal of Foreign Studies, 39(5), pp. 103-114. doi: 10.63023/2525-2445/jfs.ulis.5140",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nga, T. L. (2020) “NGÔN NGỮ HỌC KHỐI LIỆU – KHÁI NIỆM, CÁCH TIẾP CẬN, PHƯƠNG PHÁP VÀ ỨNG DỤNG TRONG NGHIÊN CỨU, GIẢNG DẠY TIẾNG ĐỨC NHƯ MỘT NGOẠI NGỮ”, VNU Journal of Foreign Studies, 36(5), pp. 75-90. https://en.ulis.vnu.edu.vn/blog/archives/vol-36-no-5-2020/",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nguyen , T. Q. (2024) “TÌM HIỂU NHỮNG KHÓ KHĂN MÀ SINH VIÊN GẶP PHẢI TRONG HỌC PHẦN PHIÊN DỊCH VÀ ĐỀ XUẤT GIẢI PHÁP KHẮC PHỤC”, Hong Duc University Journal of Science, pp. 63. https://hdujs.edu.vn/index.php/hdujs/article/view/172",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nguyen, T.N.D. (2017) “ĐỐI CHIẾU DANH NGỮ ĐỨC - VIệT VÀ KHẢO SÁT MỘT SỐ XU HƯỚNG BIẾN ĐỔI MÔ HÌNH CẤU TRÚC DANH NGỮ THÔNG QUA MỘT BẢN DỊCH TỪ TIẾNG ĐỨC SANG TIẾNG VIỆT”, VNU Journal of Foreign Studies, 33(2), pp. 34-36. https://vjol.info.vn/index.php/NCNN/article/view/29188",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Le, T. B. T., Tran, T. T. H. and Nguyen, H. L. (2025) “TEACHING THE INFLECTION OF ADJECTIVES IN GERMAN AT THE UNIVERSITY OF LANGUAGES AND INTERNATIONAL STUDIES, VIETNAM NATIONAL UNIVERSITY, HANOI”, VNU Journal of Foreign Studies, 41(2), pp. 148–165. doi: 10.63023/2525-2445/jfs.ulis.5373.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Pham, T. T. T. (2024) “THE ROLE OF DEVELOPING MEDIATION SKILLS IN FOREIGN LANGUAGE TEACHING ACCORDING TO THE COMMON EUROPEAN FRAMEWORK OF REFERENCE FOR LANGUAGES AND A CONTRASTIVE ANALYSIS WITH TRANSLATION”, VNU Journal of Foreign Studies, 40(2), pp. 155–164. doi: 10.63023/2525-2445/jfs.ulis.5250.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Lihong, D. (2022) ‘TIẾNG ĐỨC CÓ KHÓ NHƯ LỜI ĐỒN’, Cẩm nang du học Edubao. Có sẵn tại: https://edubao.org/vi/blog/life-is-too-short-to-learn-german [Truy cập ngày: 21/03/2026].",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Goethe-Institut (2023) “TẠO KHẢ NĂNG CHỨ KHÔNG PHẢI GIÁO HUẤN”, Có sẵn tại: https://www.goethe.de/ins/vn/vi/kul/fok/zukunft/25134105.html [Truy cập ngày: 21/03/2026].",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "V, BẢNG TỔNG HỢP VÀ ĐÁNH GIÁ ĐỘ TIN CẬY CỦA CÁC NGUỒN THÔNG TIN",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Báo cáo áp dụng 5 trụ cột thẩm định khắt khe để xác định độ uy tín của tài liệu : Tác giả (học hàm, uy tín chuyên môn), Cơ quan xuất bản (tầm ảnh hưởng của tạp chí/nhà xuất bản), Phương pháp nghiên cứu (tính logic và quy mô mẫu), Trích dẫn (sự thừa nhận của cộng đồng khoa học) và Tính cập nhật (thời điểm công bố)",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "STT",
+            "Tên tài liệu",
+            "Tác giả",
+            "Cơ quan xuất bản",
+            "Phương pháp nghiên cứu",
+            "Trích dẫn",
+            "Tính cập nhật",
+            "Xếp hạng độ tin cậy"
+          ],
+          [
+            "1",
+            "Errors in using inflected adjectives in German of Students at VNU University of Languages and International Studies\n",
+            "Lê Thị Bích Thủy",
+            "VNU Journal of Foreign Studies",
+            "Phân tích lỗi (Error Analysis)",
+            "10.63023/2525-2445/jfs.ulis.5249.",
+            "2024 - rất mới, rất sát với thực tế",
+            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại ULIS- VNU, bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+          ],
+          [
+            "2\n\n",
+            "Ứng dụng của ngôn ngữ học khối liệu trong nghiên cứu và giảng dạy ngoại ngữ qua ví dụ đối với tiếng Đức",
+            "Đinh Thị Thu Hiền",
+            "Tạp chí Khoa học Đại học Cần Thơ",
+            "Phân tích đối chiếu",
+            "10.22144/ctu.jvn.2021.130.",
+            "2021 - khá mới",
+            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại Đại Học Cần Thơ, được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+          ],
+          [
+            "3",
+            "Some types of oral language mediation exercises to improve language reactions for student in learning German",
+            "Lê Hà Anh",
+            "VNU Journal of Foreign Studies",
+            "Thực nghiệm sư phạm",
+            "10.63023/2525-2445/jfs.ulis.5139.",
+            "2023 - khá mới",
+            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại ULIS- VNU, bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học\n"
+          ],
+          [
+            "4",
+            "Từ loại tiếng đức và các lỗi liên quan của sinh viên khoa Ngôn Ngữ và Văn Hoá Đức",
+            "Lê Thị Bích Thủy",
+            "VNU Journal of Foreign Studies",
+            "Khảo sát thực tế",
+            "10.25073/2525-2445/vnufs.4680\n",
+            "2021 - khá mới",
+            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại ULIS- VNU, bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+          ],
+          [
+            "5",
+            "References to authors in scientific texts in German and Vietnamese",
+            "Đặng Thị Thu Hiền",
+            "VNU Journal of Foreign Studies",
+            "Phân tích đối chiếu",
+            "10.63023/2525-2445/jfs.ulis.5140",
+            "2023 - khá mới",
+            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại ULIS- VNU, bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+          ],
+          [
+            "6",
+            "Ngôn ngữ học khối liệu – khái niệm, cách tiếp cận, phương pháp và ứng dụng trong nghiên cứu, giảng dạy tiếng Đức như một ngoại ngữ",
+            "Lê Thu Nga",
+            "VNU Journal of Foreign Studies",
+            "Phân tích đối chiếu",
+            "https://en.ulis.vnu.edu.vn/blog/archives/vol-36-no-5-2020/\n",
+            "2020 - mới",
+            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại ULIS- VNU, bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+          ],
+          [
+            "7",
+            "Tìm hiểu những khó khăn mà sinh viên gặp phải trong học phần phiên dịch và đề xuất giải pháp khắc phục",
+            "Nguyễn Thị Quỳnh",
+            "Hong Duc University Journal of Science",
+            "Khảo sát và điều tra",
+            "https://hdujs.edu.vn/index.php/hdujs/article/view/172\n",
+            "2024 - mới",
+            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại Đại học Hồng Đức , bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+          ],
+          [
+            "8",
+            "Đối chiếu danh ngữ đức - việt và khảo sát một số xu hướng biến đổi mô hình cấu trúc danh ngữ thông qua một bản dịch từ Tiếng Đức sang Tiếng Việt",
+            "Nguyễn Thị Ngọc Dung",
+            "VNU Journal of Foreign Studies",
+            "Đối chiếu dịch thuật",
+            "https://vjol.info.vn/index.php/NCNN/article/view/29188\n",
+            "2017 - hơi xa so với thực tế",
+            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại ULIS- VNU, bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+          ],
+          [
+            "9",
+            "Teaching the inflection of adjectives in German at the University of Languages and International Studies, Vietnam National University, Hanoi",
+            "Lê Thị Bích Thủy",
+            "VNU Journal of Foreign Studies",
+            "Khảo sát, phân tích đối chiếu",
+            " 10.63023/2525-2445/jfs.ulis.5373.",
+            "2025 - rất mới, rất tiệm cận với thực trạng hiện nay",
+            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại ULIS- VNU, bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+          ],
+          [
+            "10",
+            "The role of developing mediation skills in foreign language teaching according to the common european framework of reference for languages and a contrastive analysis with translation",
+            "Phạm Thị Thu Trang",
+            "VNU Journal of Foreign Studies",
+            "Phân tích đối chiếu",
+            "10.63023/2525-2445/jfs.ulis.5250",
+            "2024 - mới",
+            "Độ uy tín rất cao - tác giả có uy tín khoa học cao, là giảng viên đầu ngành tại ULIS- VNU, bài viết được đăng tải lên tạp chí uy tín, có quy trình kiểm duyệt nghiêm ngặt, nhận được sự công nhận của cộng đồng học thuật, phương pháp nghiên cứu logic, rất khoa học"
+          ],
+          [
+            "11",
+            "Tiếng Đức có khó như lời đồn",
+            "Lihong Dao",
+            "Cẩm nang du học Edubao",
+            "Trải nghiệm cá nhân",
+            "https://edubao.org/vi/blog/life-is-too-short-to-learn-german",
+            "2022 - khá mới",
+            "Trung bình - tác giả là người chưa có độ uy tín, Cẩm nang Du học Edubao là một nguồn mở trên internet, bài viết chủ yếu dựa trên quan điểm và trải nghiệm cá nhân, không dựa trên bất kì tài liệu khoa học nào, dễ mang tính chủ quan, mức độ trích dẫn học thuật thấp, chỉ mang tính định hướng và chia sẻ"
+          ],
+          [
+            "12",
+            "Tạo khả năng chứ không phải giáo huấn",
+            "Goethe- Institut",
+            "Goethe-Institut",
+            "Góc nhìn của một tổ chức",
+            "https://www.goethe.de/ins/vn/vi/kul/fok/zukunft/25134105.html",
+            "2023 - khá mới",
+            "Khá uy tín - Tác giả là đội ngũ thuộc một tổ chức có uy tín tại Việt Nam, cơ quan xuất bản có uy tín trong ngành, bài viết được tổng hợp từ nhiều tài liệu khác nhau, gần như đều là tài liệu chính thống"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "VI,  KẾT LUẬN VÀ BÀI HỌC KINH NGHIỆM TRONG TÌM KIẾM HỌC THUẬT",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "    Từ việc phân tích 12 nguồn tài liệu, báo cáo đúc kết ra 4 rào cản của sinh viên Việt Nam : Khó khăn trong việc biến đổi hình thái các từ loại, Khó khăn trong việc tiếp thu hệ thống phát âm và ngữ điệu, Rào cản về cấu trúc ngữ pháp và tư duy ngôn ngữ, Áp lực tâm lý và phương pháp tiếp cận tài liệu. ",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "   Quá trình thực hiện cho thấy việc sử dụng các cơ sở dữ liệu học thuật uy tín như Google Scholar và tạp chí chuyên ngành giúp đảm bảo chất lượng nguồn thông tin. Việc lựa chọn từ khóa phù hợp, kết hợp với bộ lọc về thời gian, loại tài liệu và tính học thuật, đóng vai trò then chốt trong việc thu thập được các tài liệu có giá trị. Đồng thời, việc ưu tiên các nghiên cứu có phương pháp rõ ràng, có dữ liệu thực nghiệm và được công bố trên các tạp chí có phản biện giúp nâng cao độ tin cậy của kết quả tổng hợp. Bên cạnh đó, việc áp dụng các tiêu chí đánh giá nguồn tin như tác giả, cơ quan xuất bản, phương pháp nghiên cứu, mức độ trích dẫn và tính cập nhật đã giúp phân loại và xếp hạng độ tin cậy của tài liệu một cách có hệ thống. Quá trình này cũng cho thấy sự khác biệt rõ ràng giữa nguồn học thuật và các nguồn mở trên internet, từ đó hình thành tư duy chọn lọc và phản biện thông tin.\n   Tóm lại, kỹ năng tìm kiếm và đánh giá thông tin học thuật không chỉ hỗ trợ hiệu quả cho việc nghiên cứu chủ đề cụ thể mà còn là năng lực nền tảng quan trọng trong học tập và nghiên cứu ở bậc đại học.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      }
+    ],
+    "imageCount": 0,
+    "available": true
+  },
+  {
+    "slug": "bai-3",
+    "number": 3,
+    "title": "Viết prompt hiệu quả cho các tác vụ học tập",
+    "sourceFile": "b3 BÁO CÁO VIẾT PROMPT HIỆU QUẢ CHO CÁC TÁC VỤ HỌC TẬP.docx",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "BÁO CÁO VIẾT PROMPT HIỆU QUẢ CHO CÁC TÁC VỤ HỌC TẬP",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": "CENTER (1)"
+      },
+      {
+        "type": "paragraph",
+        "text": "I. Giới thiệu",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": "LEFT (0)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sự phát triển của các mô hình ngôn ngữ lớn như Chat GPT đã mở ra nhiều cơ hội hỗ trợ học tập. Tuy nhiên, chất lượng câu trả lời phụ thuộc đáng kể vào cách người dùng đặt câu lệnh (prompt). Báo cáo này nhằm khảo sát ảnh hưởng của các mức độ prompt khác nhau đối với kết quả đầu ra của AI thông qua ba tác vụ học tập phổ biến.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": "LEFT (0)"
+      },
+      {
+        "type": "paragraph",
+        "text": "II, Chọn 3 tác vụ học tập phổ biến",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Tóm tắt một bài đọc/tài liệu học thuật : Tóm tắt bài đọc số 1 “ Urban farming ” của Reading Test 1 trong sách IELTS Cambridge 18",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Giải thích một khái niệm phức tạp : Giải thích khái niệm “ Greenwashing ”",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": " Tạo bộ câu hỏi ôn tập cho một chủ đề : Tạo bộ câu hỏi ôn tập cho một chủ đề “ Từ vựng ngữ nghĩa Tiếng Việt ”",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "III, Xây dựng các phiên bản Prompt",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "1, Tác vụ 1 : Tóm tắt bài đọc số 1 “ Urban farming ” của Reading Test 1 trong sách IELTS Cambridge 18",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "- Prompt cơ bản (đơn giản, ngắn gọn) : “ Tóm tắt bài đọc Urban farming trong IELTS Cambridge 18 ”",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "- Prompt cải tiến (chi tiết hơn, có cấu trúc) : “ Hãy tóm tắt bài đọc ‘Urban farming’ trong IELTS Cambridge 18 bằng tiếng Việt trong khoảng 150 từ ”",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "- Prompt nâng cao (áp dụng các kỹ thuật prompt engineering như role prompting, chain-of-thought, few-shot examples) : “ Bạn là giáo viên IELTS có kinh nghiệm giảng dạy học sinh band 6.0. Hãy đọc bài \"Urban farming\" trong Reading Test 1 của sách IELTS Cambridge 18. Trước tiên, xác định chủ đề chính và các luận điểm quan trọng của bài. Sau đó loại bỏ các ví dụ hoặc thông tin phụ và viết một bản tóm tắt bằng tiếng Việt dài khoảng 150 từ. Sử dụng ngôn ngữ đơn giản, dễ hiểu, phù hợp với học sinh trình độ band 6.0 IELTS. ”",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "2, Tác vụ 2 : Khái niệm “ Greenwashing ”",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "- Prompt cơ bản (đơn giản, ngắn gọn) : “ Giải thích Greenwashing là gì ”",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "- Prompt cải tiến (chi tiết hơn, có cấu trúc) : “ Hãy giải thích khái niệm Greenwashing bằng ngôn ngữ dễ hiểu cho sinh viên đại học và đưa ra ví dụ thực tế về một doanh nghiệp sử dụng Greenwashing ”",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "- Prompt nâng cao (áp dụng các kỹ thuật prompt engineering như role prompting, chain-of-thought, few-shot examples) : “ Bạn là giảng viên môn Truyền thông môi trường. Ví dụ, khi giải thích một khái niệm cho sinh viên, cần trình bày lần lượt: định nghĩa, nguyên nhân, dấu hiệu nhận biết, ví dụ thực tế và tác động. Dựa theo cách trình bày đó, hãy giải thích khái niệm \"Greenwashing\" cho sinh viên năm nhất bằng ngôn ngữ dễ hiểu và cuối cùng tóm tắt bằng 3 ý chính ngắn gọn, dễ nhớ ”",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "3, Tác vụ 3 : Từ vựng ngữ nghĩa Tiếng Việt",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "- Prompt cơ bản (đơn giản, ngắn gọn) : “ Hãy tạo câu hỏi ôn tập về từ vựng ngữ nghĩa Tiếng Việt. ”",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "- Prompt cải tiến (chi tiết hơn, có cấu trúc) : “ Hãy tạo 10 câu hỏi ôn tập về chủ đề từ vựng ngữ nghĩa Tiếng Việt cho sinh viên đại học, gồm cả câu hỏi lý thuyết và ví dụ minh họa. ”",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "- Prompt nâng cao (áp dụng các kỹ thuật prompt engineering như role prompting, chain-of-thought, few-shot examples) : “ Bạn là giảng viên môn Nhập môn Việt ngữ tại Trường Đại học Ngoại ngữ, Đại học Quốc gia Hà Nội. Ví dụ, một câu hỏi ôn tập có thể gồm phần kiến thức lý thuyết và phần vận dụng qua ví dụ cụ thể. Dựa theo cách đó, hãy tạo bộ 10 câu hỏi ôn tập theo hình thức trắc nghiệm về chủ đề ‘Từ vựng ngữ nghĩa Tiếng Việt’ dành cho sinh viên năm nhất, sắp xếp từ mức độ cơ bản đến nâng cao và kèm đáp án ngắn gọn cho từng câu hỏi ”",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "IV, Thử nghiệm và so sánh kết quả",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "1, Thử nghiệm ",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Tác vụ 1 : Tóm tắt bài đọc số 1 “ Urban farming ” của Reading Test 1 trong sách IELTS Cambridge 18",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt cơ bản : ",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-3/01.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Viết prompt hiệu quả cho các tác vụ học tập - ảnh 1"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt cải tiến : ",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-3/02.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Viết prompt hiệu quả cho các tác vụ học tập - ảnh 2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt nâng cao : ",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-3/03.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Viết prompt hiệu quả cho các tác vụ học tập - ảnh 3"
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-3/04.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Viết prompt hiệu quả cho các tác vụ học tập - ảnh 4"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tác vụ 2 : Giải thích khái niệm “ Greenwashing ”",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt cơ bản : ",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-3/05.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Viết prompt hiệu quả cho các tác vụ học tập - ảnh 5"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt cải tiến : ",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-3/06.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Viết prompt hiệu quả cho các tác vụ học tập - ảnh 6"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt nâng cao : ",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-3/07.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Viết prompt hiệu quả cho các tác vụ học tập - ảnh 7"
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-3/08.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Viết prompt hiệu quả cho các tác vụ học tập - ảnh 8"
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-3/09.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Viết prompt hiệu quả cho các tác vụ học tập - ảnh 9"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tác vụ 3 : Tạo bộ câu hỏi ôn tập cho một chủ đề “ Từ vựng ngữ nghĩa Tiếng Việt ”",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt cơ bản : ",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-3/10.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Viết prompt hiệu quả cho các tác vụ học tập - ảnh 10"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt cải tiến : ",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-3/11.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Viết prompt hiệu quả cho các tác vụ học tập - ảnh 11"
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-3/12.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Viết prompt hiệu quả cho các tác vụ học tập - ảnh 12"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt nâng cao :",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-3/13.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Viết prompt hiệu quả cho các tác vụ học tập - ảnh 13"
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-3/14.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Viết prompt hiệu quả cho các tác vụ học tập - ảnh 14"
+      },
+      {
+        "type": "paragraph",
+        "text": "2, So sánh kết quả",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "So sánh tổng quan ",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Tiêu chí",
+            "Prompt cơ bản",
+            "Prompt cải tiến",
+            "Prompt nâng cao"
+          ],
+          [
+            "Độ rõ ràng",
+            "Thấp",
+            "Cao",
+            "Rất cao"
+          ],
+          [
+            "Độ chi tiết",
+            "Thấp",
+            "Khá cao",
+            "Rất cao"
+          ],
+          [
+            "Tính học thuật",
+            "Thấp",
+            "Trung bình",
+            "Cao"
+          ],
+          [
+            "Tính phù hợp với người học",
+            "Chưa xác định đối tượng ",
+            "Có xác định đối tượng",
+            "Xác định rõ đối tượng và bối cảnh "
+          ],
+          [
+            "Cấu trúc câu trả lời",
+            "Thiếu ổn định ",
+            "Tương đối rõ ràng",
+            "Chặt chẽ và logic "
+          ],
+          [
+            "Mức độ hữu ích",
+            "Đáp ứng yêu cầu cơ bản ",
+            "Đáp ứng khá tốt nhu cầu học tập ",
+            "Hỗ trợ học tập hiệu quả "
+          ],
+          [
+            "Khả năng ứng dụng thực tế",
+            "Hạn chế ",
+            "Khá tốt",
+            "Rất tốt"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "So sánh theo từng tác vụ ",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Tác vụ 1: Tóm tắt bài đọc Urban Farming",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Đối với prompt cơ bản, AI tạo ra bản tóm tắt ngắn nhưng chưa kiểm soát được độ dài và mức độ chi tiết. Một số lần trả lời có thể giữ lại nhiều ví dụ hoặc thông tin phụ. ",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt cải tiến giúp AI giới hạn độ dài khoảng 150 từ và sử dụng tiếng Việt, từ đó kết quả nhất quán và dễ sử dụng hơn. ",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt nâng cao tạo ra bản tóm tắt có cấu trúc rõ ràng, tập trung vào các luận điểm chính và sử dụng ngôn ngữ phù hợp với học sinh IELTS band 6.0. Nội dung không chỉ ngắn gọn mà còn dễ hiểu hơn vì AI được định hướng về đối tượng người đọc.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nhận xét: Prompt nâng cao cho kết quả gần với mục tiêu học tập nhất vì vừa đảm bảo tính chính xác vừa phù hợp với trình độ người học.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Tác vụ 2: Giải thích khái niệm Greenwashing",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt cơ bản chỉ tạo ra định nghĩa ngắn gọn về Greenwashing. Mặc dù đúng về mặt nội dung nhưng chưa cung cấp đủ bối cảnh để người học hiểu sâu.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt cải tiến bổ sung yêu cầu về ví dụ thực tế nên câu trả lời trở nên trực quan hơn và dễ liên hệ với thực tiễn.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt nâng cao yêu cầu AI trình bày theo các bước: định nghĩa, nguyên nhân, dấu hiệu nhận biết, ví dụ và tác động. Nhờ đó nội dung có tính hệ thống, hỗ trợ người học hiểu vấn đề từ nhiều góc độ thay vì chỉ ghi nhớ khái niệm.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nhận xét: Prompt nâng cao không chỉ cung cấp thông tin mà còn hỗ trợ quá trình học tập và tư duy phân tích của sinh viên.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Tác vụ 3: Tạo bộ câu hỏi ôn tập",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt cơ bản thường tạo ra các câu hỏi rời rạc, mức độ khó chưa đồng đều và thiếu đáp án.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt cải tiến tạo được số lượng câu hỏi theo yêu cầu và kết hợp giữa lý thuyết với ví dụ minh họa.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt nâng cao cho bộ câu hỏi có trình tự từ dễ đến khó, bao quát nội dung môn học và kèm đáp án ngắn gọn. Điều này giúp sinh viên vừa tự kiểm tra kiến thức vừa đối chiếu kết quả ngay sau khi làm bài.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nhận xét: Prompt nâng cao tạo ra sản phẩm có thể sử dụng trực tiếp cho mục đích ôn tập mà không cần chỉnh sửa nhiều.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "V. Phân tích hiệu quả của Prompt",
+        "style": "Heading 1",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Kết quả thử nghiệm cho thấy hiệu quả của AI phụ thuộc rất lớn vào cách xây dựng prompt. Prompt cơ bản thường chỉ cung cấp yêu cầu chung nên câu trả lời tuy đúng nhưng còn ngắn gọn, thiếu chiều sâu và chưa thực sự phù hợp với mục tiêu học tập. Trong khi đó, prompt cải tiến bổ sung các yêu cầu cụ thể về đối tượng người học, nội dung và cấu trúc đầu ra, giúp AI tạo ra câu trả lời đầy đủ và chính xác hơn. Đặc biệt, prompt nâng cao cho kết quả tốt nhất nhờ áp dụng các kỹ thuật Prompt Engineering như Role Prompting, Chain-of-Thought và Few-shot Prompting. Việc giao cho AI một vai trò cụ thể như giáo viên hoặc giảng viên giúp nội dung mang tính học thuật và phù hợp hơn với người học. Đồng thời, việc yêu cầu AI thực hiện nhiệm vụ theo từng bước giúp câu trả lời có tính logic, hạn chế bỏ sót ý và dễ theo dõi. Bên cạnh đó, các ví dụ hoặc khuôn mẫu được cung cấp trong prompt giúp AI hiểu rõ định dạng mong muốn và tạo ra kết quả nhất quán hơn. Qua đó có thể thấy rằng chất lượng đầu ra của AI không chỉ phụ thuộc vào khả năng của mô hình mà còn phụ thuộc trực tiếp vào mức độ rõ ràng, chi tiết và có cấu trúc của prompt do người dùng thiết kế. ",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "VI. Nguyên tắc và mẹo viết Prompt hiệu quả",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Từ kết quả thực nghiệm, nhóm rút ra các nguyên tắc sau:",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Xác định rõ mục tiêu : Prompt cần nêu rõ AI phải thực hiện nhiệm vụ gì như tóm tắt, giải thích hay tạo câu hỏi.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Xác định đối tượng người học : Sinh viên năm nhất, Học sinh IELTS band 6.0, Sinh viên đại học,....",
+        "style": "Heading 3",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Quy định cấu trúc đầu ra : quy định số lượng câu hỏi, độ dài văn bản, các mục cần trình bày,...",
+        "style": "Heading 3",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": " Sử dụng Role Prompting : Giao cho AI một vai trò cụ thể giúp nâng cao tính chuyên môn và tính nhất quán của câu trả lời.",
+        "style": "Heading 3",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Chia nhỏ nhiệm vụ : Những yêu cầu phức tạp nên được chia thành các bước rõ ràng để AI xử lý tuần tự.",
+        "style": "Heading 3",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Cung cấp ví dụ mẫu : Ví dụ giúp AI hiểu rõ định dạng mong muốn và giảm sai lệch trong kết quả.",
+        "style": "Heading 3",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Kết hợp nhiều kỹ thuật Prompt Engineering : Hiệu quả cao nhất đạt được khi kết hợp Role Prompting, Chain-of-Thought Prompting, Few-shot Prompting, Structured Prompting",
+        "style": "Heading 3",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "VII. Kết luận",
+        "style": "Heading 1",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Thông qua ba tác vụ học tập và chín phiên bản prompt khác nhau, có thể khẳng định rằng chất lượng prompt ảnh hưởng trực tiếp đến chất lượng đầu ra của AI. Prompt cơ bản chỉ đáp ứng yêu cầu tối thiểu, trong khi prompt cải tiến giúp tăng độ chính xác và tính phù hợp. Prompt nâng cao, khi kết hợp nhiều kỹ thuật Prompt Engineering, tạo ra các câu trả lời có cấu trúc rõ ràng, mang tính học thuật cao và phù hợp với nhu cầu học tập thực tế. Kết quả thử nghiệm cho thấy người học không chỉ cần biết sử dụng AI mà còn cần phát triển kỹ năng thiết kế prompt. Đây là năng lực quan trọng giúp khai thác hiệu quả các công cụ AI trong học tập, nghiên cứu và công việc trong tương lai.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      }
+    ],
+    "imageCount": 14,
+    "available": true
+  },
+  {
+    "slug": "bai-4",
+    "number": 4,
+    "title": "Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm",
+    "sourceFile": "b4 BÁO CÁO  SỬ DỤNG CÁC CÔNG CỤ TRỰC TUYẾN TRONG DỰ ÁN NHÓM.docx",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "BÁO CÁO ",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": "CENTER (1)"
+      },
+      {
+        "type": "paragraph",
+        "text": "SỬ DỤNG CÁC CÔNG CỤ TRỰC TUYẾN TRONG DỰ ÁN NHÓM",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": "CENTER (1)"
+      },
+      {
+        "type": "paragraph",
+        "text": "I, Thông tin chung",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Tên dự án : Fast Fashion ảnh hưởng như thế nào đến thói quen chi tiêu và nhận thức về tiêu dùng bền vững của sinh viên QH2025 khoa Ngôn Ngữ và Văn Hóa Đức, Trường Đại học Ngoại Ngữ",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Thời gian thực hiện : 1 tuần",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Vai trò : Trưởng nhóm",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "II, Quá trình sử dụng các công cụ trực tuyến trong dự án nhóm",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Trong quá trình thực hiện dự án nhóm, em đã sử dụng các công cụ hợp tác trực tuyến gồm Google Sheets, Google Docs, Google Drive và Zalo để hỗ trợ quản lý công việc, soạn thảo tài liệu, lưu trữ dữ liệu và trao đổi thông tin với các thành viên trong nhóm. Các công cụ này giúp công việc được thực hiện có tổ chức hơn, nâng cao hiệu quả phối hợp và đảm bảo tiến độ của dự án.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "1,  Google Sheets – Quản lý công việc",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Google Sheets là công cụ em lựa chọn để quản lý và điều phối công việc của nhóm. Ngay từ đầu dự án, em thiết lập một bảng quản lý nhiệm vụ gồm các thông tin như nội dung công việc, người đảm nhận, sản phẩm, ghi chú, thời hạn hoàn thành, trạng thái thực hiện.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-4/01.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm - ảnh 1"
+      },
+      {
+        "type": "paragraph",
+        "text": "Với vai trò trưởng nhóm, em trực tiếp phân chia nhiệm vụ cho từng thành viên dựa trên năng lực và thời gian của mỗi người. Cụ thể, các nhiệm vụ bao gồm làm nội dung cho các phần dựa trên outline đã thống nhất và làm slide. Sau khi phân công, em thường xuyên kiểm tra tiến độ thực hiện và cập nhật trạng thái công việc trên Google Sheets ít nhất ba lần mỗi tuần.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-4/02.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm - ảnh 2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ngoài việc theo dõi tiến độ của toàn nhóm, em còn sử dụng Google Sheets để quản lý các nhiệm vụ cá nhân, rà soát tiến độ và chất lượng sản phẩm trước khi nộp. Công cụ này giúp em dễ dàng nắm bắt tình hình thực hiện dự án, kịp thời phát hiện các nhiệm vụ chậm tiến độ và đưa ra phương án hỗ trợ phù hợp.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Thông qua Google Sheets, việc quản lý dự án trở nên minh bạch và khoa học hơn. Mỗi thành viên đều có thể theo dõi công việc của mình cũng như của các thành viên khác, từ đó nâng cao tinh thần trách nhiệm và hiệu quả phối hợp nhóm.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "2. Google Docs – Soạn thảo cộng tác",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Google Docs là công cụ được nhóm sử dụng để biên soạn báo cáo nghiên cứu. Em là người tạo tài liệu chính, thiết lập quyền truy cập cho các thành viên để các thành viên thực hiện các phần nội dung đã được phân công trên Google Sheets.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Bên cạnh nhiệm vụ quản lý, em trực tiếp tham gia xây dựng phần cơ sở lý thuyết về Fast Fashion, tiêu dùng bền vững và hành vi tiêu dùng của sinh viên. Em cũng thực hiện việc chỉnh sửa nội dung, thống nhất cách trình bày, kiểm tra lỗi chính tả và đảm bảo tính nhất quán giữa các phần của báo cáo.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Trong quá trình làm việc, em thường xuyên sử dụng tính năng nhận xét để góp ý, chỉnh sửa hoặc yêu cầu các thành viên bổ sung nội dung còn thiếu. Đồng thời, em theo dõi lịch sử chỉnh sửa để đánh giá mức độ đóng góp của từng thành viên và hỗ trợ khi cần thiết. ",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-4/03.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm - ảnh 3"
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-4/04.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm - ảnh 4"
+      },
+      {
+        "type": "paragraph",
+        "text": "Google Docs mang lại nhiều lợi ích cho nhóm vì cho phép nhiều người cùng chỉnh sửa trên một tài liệu theo thời gian thực. Nhờ đó, quá trình biên soạn báo cáo diễn ra thuận lợi hơn, hạn chế tình trạng thất lạc dữ liệu và tiết kiệm đáng kể thời gian làm việc.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-4/05.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm - ảnh 5"
+      },
+      {
+        "type": "paragraph",
+        "text": "3. Google Drive – Quản lý tài liệu",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Google Drive được sử dụng làm nơi lưu trữ toàn bộ tài liệu liên quan đến dự án. Với vai trò trưởng nhóm, tôi là người thiết lập cấu trúc thư mục chung và phân quyền truy cập cho các thành viên.",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-4/06.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm - ảnh 6"
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-4/07.png",
+        "width": 2048,
+        "height": 1423,
+        "alt": "Minh chứng Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm - ảnh 7"
+      },
+      {
+        "type": "paragraph",
+        "text": "Để thuận tiện cho việc quản lý, em xây dựng hệ thống thư mục theo từng nhóm nội dung gồm:",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Tài liệu tham khảo",
+        "style": "Heading 4",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Phiếu khảo sát",
+        "style": "Heading 4",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Content",
+        "style": "Heading 4",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-4/08.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm - ảnh 8"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ngoài ra, em thống nhất quy tắc đặt tên tệp là tên các nội dung mình đảm nhận nhằm giúp các thành viên dễ dàng tìm kiếm và sử dụng tài liệu. Em cũng chịu trách nhiệm kiểm tra việc lưu trữ tài liệu của các thành viên, đảm bảo tất cả tệp tin được sắp xếp đúng vị trí và có quyền truy cập phù hợp. Nhờ đó, nhóm có thể làm việc trên cùng một hệ thống dữ liệu tập trung mà không gặp khó khăn trong quá trình tìm kiếm thông tin.",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "4. Zalo – Giao tiếp nhóm",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Zalo là công cụ giao tiếp chính của nhóm trong suốt thời gian thực hiện dự án. Là trưởng nhóm, em chịu trách nhiệm điều phối các cuộc thảo luận, truyền đạt thông tin và kết nối các thành viên. Em thường xuyên sử dụng Zalo để thông báo kế hoạch làm việc, phân công nhiệm vụ, nhắc nhở thời hạn hoàn thành công việc và giải đáp các thắc mắc liên quan đến dự án. Khi có vấn đề phát sinh, em chủ động trao đổi với các thành viên để tìm giải pháp phù hợp nhằm đảm bảo tiến độ chung của nhóm.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-4/09.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm - ảnh 9"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ngoài ra, em cũng khuyến khích các thành viên chia sẻ ý kiến, đóng góp đề xuất và hỗ trợ lẫn nhau trong quá trình thực hiện nhiệm vụ. Trong một tuần triển khai dự án, em đã có trên 10 lượt tương tác liên quan đến việc điều phối, góp ý và hỗ trợ thành viên khác.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-4/10.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm - ảnh 10"
+      },
+      {
+        "type": "paragraph",
+        "text": "Việc sử dụng Zalo giúp nhóm duy trì liên lạc thường xuyên, xử lý các vấn đề nhanh chóng và nâng cao hiệu quả làm việc nhóm.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-4/11.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm - ảnh 11"
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-4/12.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm - ảnh 12"
+      },
+      {
+        "type": "paragraph",
+        "text": "III, Những khó khăn gặp phải và cách giải quyết",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "1. Khó khăn trong việc sắp xếp tiến độ chung của nhóm",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Do các thành viên có lịch học khác nhau nên việc thống nhất thời gian hoàn thành nhiệm vụ gặp nhiều khó khăn. Một số công việc có nguy cơ chậm tiến độ do thành viên bận lịch học hoặc hoạt động cá nhân. Để giải quyết vấn đề này, em xây dựng kế hoạch công việc ngay từ đầu dự án, quy định rõ thời hạn hoàn thành cho từng nhiệm vụ và thường xuyên theo dõi tiến độ trên Google Sheets. Nhờ đó, nhóm có thể chủ động điều chỉnh kế hoạch khi cần thiết.",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "2. Khó khăn trong việc phối hợp nội dung báo cáo",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Khi nhiều thành viên cùng tham gia viết báo cáo, nội dung đôi khi chưa thống nhất về cách trình bày và bố cục. Để khắc phục, em phân chia rõ từng phần phụ trách, đồng thời thực hiện rà soát và chỉnh sửa toàn bộ báo cáo trước khi hoàn thiện. Việc sử dụng tính năng bình luận trên Google Docs cũng giúp nhóm trao đổi hiệu quả hơn trong quá trình chỉnh sửa.",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "3. Khó khăn trong việc quản lý tài liệu nghiên cứu",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Dự án sử dụng nhiều tài liệu tham khảo liên quan đến Fast Fashion và tiêu dùng bền vững, khiến việc lưu trữ và tìm kiếm thông tin ban đầu khá phức tạp.Vì vậy, em đã xây dựng hệ thống thư mục nhiều cấp trên Google Drive và áp dụng quy tắc đặt tên tệp thống nhất cho toàn bộ nhóm. Nhờ đó, các thành viên có thể nhanh chóng tìm kiếm và sử dụng tài liệu khi cần thiết.",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "IV. Đánh giá hiệu quả các công cụ",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Qua quá trình thực hiện dự án, tôi nhận thấy các công cụ hợp tác trực tuyến đóng vai trò rất quan trọng trong việc hỗ trợ làm việc nhóm. Google Sheets giúp quản lý tiến độ công việc hiệu quả; Google Docs hỗ trợ cộng tác và chỉnh sửa nội dung theo thời gian thực; Google Drive tạo môi trường lưu trữ tập trung, khoa học; còn Zalo giúp trao đổi thông tin nhanh chóng và thuận tiện.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Mặc dù vẫn tồn tại một số hạn chế như phụ thuộc vào kết nối Internet hoặc khó tìm lại thông tin cũ trên Zalo, Google Sheets vẫn có một số hạn chế so với các nền tảng quản lý dự án chuyên dụng như Trello, Asana hay ClickUp. Một trong những hạn chế lớn nhất là Google Sheets không có hệ thống nhắc việc và thông báo tự động theo từng nhiệm vụ. Người dùng phải chủ động mở bảng tính để kiểm tra tiến độ và thời hạn công việc. Trong khi đó, các công cụ quản lý dự án chuyên nghiệp có thể gửi thông báo khi gần đến deadline, khi nhiệm vụ được cập nhật hoặc khi có thành viên được gắn vào một công việc cụ thể. Điều này giúp giảm nguy cơ bỏ sót nhiệm vụ và hỗ trợ theo dõi tiến độ hiệu quả hơn. Nhìn chung các công cụ này đã góp phần nâng cao hiệu quả quản lý và phối hợp công việc trong nhóm. Đặc biệt, với vai trò trưởng nhóm, em có thể dễ dàng theo dõi tiến độ, hỗ trợ thành viên và điều phối dự án thông qua việc kết hợp các công cụ trên.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "V. Kết luận",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Sau một tuần thực hiện dự án “Fast Fashion ảnh hưởng như thế nào đến thói quen chi tiêu và nhận thức về tiêu dùng bền vững của sinh viên QH2025 Khoa Ngôn ngữ và Văn hóa Đức, Trường Đại học Ngoại ngữ”, em đã sử dụng hiệu quả các công cụ Google Sheets, Google Docs, Google Drive và Zalo để quản lý, điều phối và hỗ trợ các thành viên trong nhóm. Thông qua quá trình này, em nhận thấy mình không chỉ nâng cao kỹ năng sử dụng công nghệ số mà còn phát triển các kỹ năng quan trọng như quản lý dự án, giao tiếp, làm việc nhóm và giải quyết vấn đề. Những kinh nghiệm thu được từ dự án sẽ là nền tảng hữu ích cho các hoạt động học tập và làm việc trong tương lai.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      }
+    ],
+    "imageCount": 12,
+    "available": true
+  },
+  {
+    "slug": "bai-5",
+    "number": 5,
+    "title": "Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung",
+    "sourceFile": "Bài 5_ .pdf",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Trịnh Phương Anh",
+        "style": "Author",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "BÁO CÁO SỬ DỤNG AI TẠO SINH TRONG SÁNG TẠO NỘI DUNG SỐ",
+        "style": "Title",
+        "isList": false,
+        "level": null,
+        "alignment": "CENTER (1)"
+      },
+      {
+        "type": "paragraph",
+        "text": "1. Tên dự án",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Thiết kế infographic song ngữ Đức – Việt: “Pünktlichkeit in Deutschland – Văn hóa đúng giờ ở Đức”",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Mục tiêu",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Dự án giới thiệu ngắn gọn về văn hóa đúng giờ của người Đức, đồng thời cung cấp một số từ vựng và mẫu câu tiếng Đức cơ bản. Sản phẩm hướng đến sinh viên ngành Ngôn ngữ Đức và những người đang tìm hiểu văn hóa Đức.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Sản phẩm cuối cùng",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Một infographic khổ A4, gồm:",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Khái niệm về sự đúng giờ.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Vai trò của việc đúng giờ trong học tập, công việc và đời sống.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Một số lời khuyên khi giao tiếp với người Đức.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Từ vựng và mẫu câu tiếng Đức liên quan.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "2. Các công cụ AI đã sử dụng",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Trong quá trình thực hiện, em sử dụng bốn công cụ AI:",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "1. ChatGPT: xây dựng nội dung và đề xuất bố cục.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "2. Google Gemini: kiểm tra nội dung và cách diễn đạt tiếng Đức.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "3. DALL-E: tạo hình minh họa.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "4. Canva AI: thiết kế và hoàn thiện infographic.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "3. Quá trình sử dụng AI",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "3.1. Sử dụng ChatGPT để xây dựng nội dung",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt đã sử dụng:",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Hãy xây dựng nội dung ngắn gọn cho infographic song ngữ Đức – Việt với chủ đề “Pünktlichkeit in Deutschland – Văn hóa đúng giờ ở Đức”. Nội dung phù hợp với sinh viên ngành Ngôn ngữ Đức, gồm khái niệm, ý nghĩa, ví dụ trong đời sống và một số mẫu câu tiếng Đức.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-5/01-chatgpt.png",
+        "width": 881,
+        "height": 817,
+        "alt": "Ảnh chụp quá trình sử dụng ChatGPT để xây dựng nội dung infographic"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kết quả nhận được:",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "ChatGPT đề xuất nội dung theo bốn phần:",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Khái niệm về sự đúng giờ.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Những tình huống cần đúng giờ.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Cách xử lý khi đến muộn.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Các từ vựng và mẫu câu tiếng Đức.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Em lựa chọn các nội dung phù hợp, rút ngắn câu và loại bỏ những phần trùng lặp để infographic dễ đọc hơn.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "3.2. Sử dụng Google Gemini để kiểm tra tiếng Đức",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt đã sử dụng:",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Kiểm tra ngữ pháp và cách diễn đạt của các câu tiếng Đức sau. Hãy sửa lại sao cho tự nhiên, đơn giản và phù hợp với người học trình độ A2–B1:\n“Pünktlichkeit ist in Deutschland sehr wichtig.”\n“Wenn man zu spät kommt, soll man vorher Bescheid sagen.”\n“Entschuldigung, ich komme ungefähr zehn Minuten später.”",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-5/02-gemini.png",
+        "width": 822,
+        "height": 818,
+        "alt": "Ảnh chụp quá trình sử dụng Google Gemini để kiểm tra tiếng Đức"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kết quả nhận được:",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Gemini xác nhận các câu cơ bản đúng ngữ pháp và đề xuất cách diễn đạt tự nhiên hơn:",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Pünktlichkeit spielt in Deutschland eine wichtige Rolle.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Wenn man sich verspätet, sollte man rechtzeitig Bescheid geben.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Entschuldigung, ich werde mich um etwa zehn Minuten verspäten.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Em giữ lại những câu đơn giản, phù hợp với trình độ của sinh viên năm đầu và dễ đưa vào infographic.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "3.3. Sử dụng DALL-E để tạo hình ảnh",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt đã sử dụng:",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Create a clean flat-style illustration of two university students arriving on time for an appointment in Germany. Include a clock, a train station and subtle German cultural elements. Use blue, yellow, black and white. Do not include any text.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-5/03-dalle-prompt.png",
+        "width": 845,
+        "height": 630,
+        "alt": "Ảnh chụp prompt và kết quả tạo hình minh họa bằng DALL-E"
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-5/04-dalle-illustration.png",
+        "width": 1402,
+        "height": 1122,
+        "alt": "Hình minh họa DALL-E về sinh viên, đồng hồ và nhà ga tại Đức"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kết quả nhận được:",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "DALL-E tạo hình ảnh có đồng hồ, sinh viên và nhà ga. Hình ảnh phù hợp với chủ đề nhưng một số chi tiết còn hơi nhiều.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Em đã:",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Cắt bớt phần nền không cần thiết.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Chọn hình không có chữ để tránh lỗi ký tự.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Điều chỉnh độ sáng và kích thước hình.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Chỉ sử dụng hình ảnh làm yếu tố minh họa, không để lấn át nội dung.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "3.4. Sử dụng Canva AI để thiết kế",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt đã sử dụng:",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Thiết kế infographic A4 dọc với chủ đề “Pünktlichkeit in Deutschland – Văn hóa đúng giờ ở Đức”. Phong cách hiện đại, học thuật, dễ đọc, sử dụng màu xanh dương, vàng, đen và trắng. Bố cục gồm tiêu đề, ba phần nội dung, từ vựng tiếng Đức và hình minh họa.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Kết quả nhận được:",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Canva AI tạo bố cục ban đầu khá đầy đủ nhưng còn nhiều chữ và khoảng cách giữa các phần chưa cân đối.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Em đã chỉnh sửa:",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Rút gọn nội dung.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Chia thông tin thành các khối nhỏ.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Thống nhất kiểu chữ và kích thước tiêu đề.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Thêm biểu tượng đồng hồ, lịch và phương tiện giao thông.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Căn chỉnh lại hình ảnh do DALL-E tạo.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Thêm tên sinh viên và nguồn công cụ AI ở cuối sản phẩm.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "4. So sánh các công cụ AI",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Công cụ",
+            "Ưu điểm",
+            "Hạn chế"
+          ],
+          [
+            "ChatGPT",
+            "Lên ý tưởng nhanh, nội dung rõ ràng, dễ điều chỉnh",
+            "Một số nội dung còn dài hoặc mang tính khái quát"
+          ],
+          [
+            "Gemini",
+            "Kiểm tra tiếng Đức tốt, đưa ra nhiều cách diễn đạt",
+            "Một số câu sửa lại hơi khó với người học trình độ thấp"
+          ],
+          [
+            "DALL-E",
+            "Tạo hình ảnh đúng chủ đề, phong cách đa dạng",
+            "Khó tạo chữ chính xác, đôi khi xuất hiện chi tiết không cần thiết"
+          ],
+          [
+            "Canva AI",
+            "Thiết kế nhanh, có nhiều mẫu và biểu tượng",
+            "Bố cục tự động đôi khi rối, vẫn cần chỉnh sửa thủ công"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Qua quá trình sử dụng, em nhận thấy không có công cụ nào có thể tự hoàn thiện toàn bộ sản phẩm. Các công cụ AI chỉ đạt hiệu quả tốt khi được kết hợp với nhau và có sự lựa chọn, chỉnh sửa của người sử dụng.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "5. Nội dung sản phẩm cuối cùng",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "PÜNKTLICHKEIT IN DEUTSCHLAND",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Văn hóa đúng giờ ở Đức",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "1. Warum ist Pünktlichkeit wichtig?",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Tại sao sự đúng giờ lại quan trọng?",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Pünktlichkeit zeigt Respekt, Zuverlässigkeit und Verantwortungsbewusstsein.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Sự đúng giờ thể hiện sự tôn trọng, đáng tin cậy và có trách nhiệm.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "2. In welchen Situationen sollte man pünktlich sein?",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Những tình huống cần đúng giờ",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "In der Universität – Tại trường đại học.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Bei der Arbeit – Trong công việc.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Bei einem Termin – Khi có cuộc hẹn.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Bei öffentlichen Verkehrsmitteln – Khi sử dụng phương tiện công cộng.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "3. Was sollte man bei einer Verspätung tun?",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nên làm gì khi đến muộn?",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Frühzeitig Bescheid geben – Thông báo sớm.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Sich entschuldigen – Xin lỗi.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Den Grund kurz erklären – Giải thích ngắn gọn.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine neue Uhrzeit vorschlagen – Đề xuất thời gian mới.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "4. Nützliche Sätze",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Mẫu câu hữu ích",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Entschuldigung, ich verspäte mich.\nXin lỗi, tôi sẽ đến muộn.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Ich komme etwa zehn Minuten später.\nTôi sẽ đến muộn khoảng mười phút.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Vielen Dank für Ihr Verständnis.\nCảm ơn sự thông cảm của bạn.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Ich werde pünktlich da sein.\nTôi sẽ có mặt đúng giờ.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "6. Vai trò của AI trong quá trình sáng tạo",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Những phần AI làm tốt",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "AI hỗ trợ em tìm kiếm ý tưởng, xây dựng nội dung và tạo bố cục nhanh hơn. Các công cụ cũng giúp kiểm tra tiếng Đức, đề xuất hình ảnh và trình bày thông tin trực quan. Nhờ đó, thời gian thực hiện dự án được rút ngắn đáng kể.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Những phần AI còn hạn chế",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "AI đôi khi tạo nội dung dài, lặp ý hoặc chưa phù hợp với trình độ người học. Hình ảnh AI có thể xuất hiện chi tiết sai và không thể hiện chính xác chữ viết. Bố cục do Canva AI tạo cũng chưa hoàn toàn cân đối.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Vì vậy, người sử dụng cần kiểm tra thông tin, sửa ngôn ngữ và lựa chọn kết quả phù hợp.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "AI thay đổi quy trình sáng tạo như thế nào?",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Trước đây, em phải tự tìm ý tưởng, viết nội dung, tìm hình ảnh và thiết kế từng phần. Khi sử dụng AI, em có thể nhanh chóng tạo nhiều phương án khác nhau để tham khảo.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Tuy nhiên, em vẫn là người quyết định chủ đề, lựa chọn nội dung, chỉnh sửa hình ảnh và hoàn thiện sản phẩm. AI đóng vai trò hỗ trợ chứ không thay thế hoàn toàn khả năng sáng tạo của con người.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Các vấn đề đạo đức cần cân nhắc",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Khi sử dụng AI, cần lưu ý:",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Không sao chép toàn bộ kết quả AI mà không chỉnh sửa.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Kiểm chứng thông tin trước khi sử dụng.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Ghi rõ công cụ AI đã hỗ trợ.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Không nhập thông tin cá nhân hoặc dữ liệu riêng tư.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Tránh tạo nội dung định kiến về người Đức hoặc văn hóa Đức.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Tôn trọng bản quyền hình ảnh và tài liệu tham khảo.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "7. Kết luận",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Dự án giúp em hiểu rõ hơn cách kết hợp nhiều công cụ AI trong quá trình sáng tạo nội dung số. ChatGPT và Gemini hỗ trợ nội dung, DALL-E tạo hình ảnh, còn Canva AI hỗ trợ thiết kế.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Qua quá trình thực hiện, em nhận thấy AI giúp tiết kiệm thời gian và mở rộng ý tưởng nhưng sản phẩm cuối cùng vẫn cần sự kiểm tra, chỉnh sửa và đóng góp sáng tạo của người thực hiện.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-5/05-final-infographic.png",
+        "width": 1024,
+        "height": 1536,
+        "alt": "Infographic hoàn chỉnh Pünktlichkeit in Deutschland – Văn hóa đúng giờ ở Đức"
+      }
+    ],
+    "imageCount": 5,
+    "available": true,
+    "coverImage": "/assets/assignments/bai-5/05-final-infographic.png"
+  },
+  {
+    "slug": "bai-6",
+    "number": 6,
+    "title": "Sử dụng AI có trách nhiệm trong học tập và nghiên cứu",
+    "sourceFile": "B6 BÁO CÁO PHÁT TRIỂN KỸ NĂNG SỬ DỤNG AI CÓ TRÁCH NHIỆM VÀ ĐẠO ĐỨC TRONG HỌC TẬP VÀ NGHIÊN CỨU.docx",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "BÁO CÁO PHÁT TRIỂN KỸ NĂNG SỬ DỤNG AI CÓ TRÁCH NHIỆM VÀ ĐẠO ĐỨC TRONG HỌC TẬP VÀ NGHIÊN CỨU ",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": "CENTER (1)"
+      },
+      {
+        "type": "paragraph",
+        "text": "I, Nghiên cứu chính sách của Đại học Quốc gia Hà Nội ( VNU ) về sử dụng AI trong học tập và nghiên cứu",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Đại học Quốc gia Hà Nội (VNU) là một trong những đơn vị tiên phong tại Việt Nam trong việc đưa ra các định hướng ứng dụng trí tuệ nhân tạo (AI) vào giảng dạy, học tập và nghiên cứu khoa học song hành với việc kiểm soát nghiêm ngặt liêm chính học thuật. Tại VNU, các quy định liên quan đến AI được tích hợp trực tiếp vào Quy định về Liêm chính học thuật trong Đào tạo và Nghiên cứu khoa học cũng như các hướng dẫn cập nhật từ Ban Đào tạo:",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Chấp nhận có kiểm soát: VNU khuyến khích sinh viên và giảng viên tiếp cận công nghệ mới nhằm nâng cao hiệu suất tìm kiếm thông tin, hiệu đính ngôn ngữ, hoặc phát triển ý tưởng sơ khởi. Tuy nhiên, AI chỉ được coi là \"công cụ bổ trợ nâng cao hiệu suất cá nhân\", không phải là chủ thể sáng tạo thay thế con người.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nguyên tắc Liêm chính và Minh bạch: Mọi công trình nghiên cứu, khóa luận tốt nghiệp, tiểu luận hay bài tập nhóm có sử dụng dữ liệu hoặc sự trợ giúp trực tiếp từ AI tạo sinh (như ChatGPT, Gemini, Claude...) đều phải được khai báo tường minh trong phụ lục hoặc ghi chú nguồn lực.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Hệ thống giám sát kỹ thuật: VNU áp dụng hệ thống quét đạo văn tự động kết hợp phần mềm nội bộ (như hệ thống DoIT phát triển bởi Đại học Công nghệ - VNU, hoặc Turnitin) có tích hợp thuật toán phát hiện cấu trúc câu và mẫu văn bản do AI tạo ra (AI-detector).",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Chế tài xử lý: Hành vi nộp sản phẩm hoàn toàn do AI viết mà không khai báo, hoặc sử dụng AI để ngụy tạo số liệu nghiên cứu thực nghiệm được khép vào lỗi nặng: \"Gian lận kết quả học tập\" và \"Đạo văn học thuật\". Hình thức xử lý cao nhất có thể là hủy bỏ kết quả học tập môn học, đình chỉ thi hoặc kỷ luật cảnh cáo trước toàn trường.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "II.  Thực hiện nhiệm vụ học tập với sự hỗ trợ của AI",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nhiệm vụ lựa chọn: Chuẩn bị bài thuyết trình nói cá nhân cuối kì II Teil 2 (Sprechen - Teil 2) bằng tiếng Đức theo định dạng chuẩn đánh giá năng lực ngoại ngữ VNU-TESTS cho sinh viên năm nhất khoa Đức - ULIS.",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Chủ đề bài thuyết trình: Sollte man öffentliche Verkehrsmittel oder private Fahrzeuge nutzen? ( Mọi người nên sử dụng phương tiện giao thông công cộng hay phương tiện cá nhân? )",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "1. Nhật ký tương tác với AI (Prompt & Output)",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Bước 1: Tạo cấu trúc dàn ý bài nói (Sprechen - Teil 2)",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt 1 :\n\"Bạn là một giảng viên tiếng Đức tại Khoa Đức - ULIS, ĐHQGHN. Hãy giúp tôi lập dàn ý chi tiết cho bài thuyết trình Sprechen Teil 2 (độ dài khoảng 3 - 4 phút) về chủ đề: 'Sollte man öffentliche Verkehrsmittel oder private Fahrzeuge nutzen? '. Dàn ý cần chia rõ 5 phần theo cấu trúc chuẩn bài thi: Einleitung, Eigene Situation, Situation im Heimatland, Vor- und Nachteile, Eigene Meinung & Abschluss”",
+        "style": "Heading 4",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Output của AI :\nAI cung cấp cấu trúc chi tiết bằng tiếng Đức kèm các mẫu câu chuyển ý quan trọng",
+        "style": "Heading 2",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-6/01.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Sử dụng AI có trách nhiệm trong học tập và nghiên cứu - ảnh 1"
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-6/02.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Sử dụng AI có trách nhiệm trong học tập và nghiên cứu - ảnh 2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bước 2: Tìm kiếm từ vựng chuyên ngành và sửa lỗi diễn đạt",
+        "style": "Heading 4",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Prompt 2 (Yêu cầu tối ưu hóa từ vựng nâng cao):\n\"Hãy gợi ý cho tôi 10 từ vựng nâng cao (mức độ B1-B2) liên quan đến chủ đề giao thông đô thị và bảo vệ môi trường bằng tiếng Đức để tôi đưa vào bài nói. Viết rõ nghĩa tiếng Việt.\"",
+        "style": "Heading 2",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Output của AI:",
+        "style": "Heading 2",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "\nAI cung cấp danh sách từ vựng hữu ích ",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-6/03.png",
+        "width": 1366,
+        "height": 768,
+        "alt": "Minh chứng Sử dụng AI có trách nhiệm trong học tập và nghiên cứu - ảnh 3"
+      },
+      {
+        "type": "paragraph",
+        "text": "2. Đánh giá, Chỉnh sửa và Tích hợp đầu ra của AI",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Đầu ra của AI chỉ đóng vai trò là một \"bộ khung\" ngôn ngữ. Để hoàn thành bài nói đạt điểm cao tại Khoa Đức - ULIS, tôi đã tiến hành đánh giá và tự mình bổ sung và điều chỉnh.",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Tích hợp trải nghiệm thực tế: AI gợi ý phần \"Trải nghiệm cá nhân\" một cách chung chung. Tôi đã tự viết lại phần này bằng trải nghiệm di chuyển thực tế hàng ngày của mình bằng tuyến xe buýt số 32 từ ngoại ô đến giảng đường ULIS trên đường Phạm Văn Đồng, Cầu Giấy để tạo tính chân thực cho bài nói.",
+        "style": "Heading 2",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Chỉnh sửa lỗi diễn đạt: Một số câu trúc do AI gợi ý quá dài dòng và mang tính văn viết. Tôi đã chủ động rút ngắn, đơn giản hóa cấu trúc câu thành dạng văn nói để khi thuyết trình trước giảng viên được tự nhiên, trôi chảy.",
+        "style": "Heading 2",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Luyện tập phát âm chủ động: Tôi dùng danh sách 10 từ vựng nâng cao của AI để tra cứu lại cách phát âm chuẩn trên từ điển nhằm đảm bảo không phát âm sai các từ khó khi thi nói trực tiếp.",
+        "style": "Heading 2",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "3. Tuyên bố sử dụng AI minh bạch (AI Citation)",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Để đảm bảo tinh thần liêm chính học thuật của sinh viên Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU), việc sử dụng AI được khai báo tường minh cuối bài viết. Tuyên bố về việc sử dụng AI :",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Công cụ sử dụng: ChatGPT (mô hình GPT-4o).",
+        "style": "Heading 2",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Phạm vi hỗ trợ: Gợi ý cấu trúc dàn ý bài thuyết trình nói (Sprechen - Teil 2) và cung cấp danh sách từ vựng học thuật chuyên ngành B1 (ngày thực hiện: 15/06/2026).",
+        "style": "Heading 2",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Cam kết: Nội dung chi tiết phần trải nghiệm thực tế, các luận điểm cá nhân và quá trình luyện nói đều do sinh viên tự thực hiện độc lập 100%.",
+        "style": "Heading 2",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "III. PHÂN TÍCH CÁC VẤN ĐỀ ĐẠO ĐỨC TRONG HỌC THUẬT",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "1. Ranh giới giữa \"Hỗ trợ hợp lý\" và \"Gian lận học thuật\"",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Hỗ trợ hợp lý: AI hoạt động như một cộng sự hữu ích. Sinh viên dùng AI để giải thích các thuật toán phức tạp, sửa lỗi cú pháp tiếng Anh, gợi ý các hướng tiếp cận đề tài hoặc định dạng tài liệu tham khảo.",
+        "style": "Heading 3",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Gian lận học thuật: Vượt qua ranh giới khi để AI viết thay toàn bộ bài làm rồi nộp trực tiếp; dùng các công cụ lách luật (AI rewriter) để thay đổi từ ngữ nhằm qua mặt hệ thống kiểm tra đạo văn DoIT/Turnitin; hoặc ngụy tạo kết quả nghiên cứu khoa học từ các mô hình học máy mà không thông qua thực nghiệm thực tế.",
+        "style": "Heading 3",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "2. Quyền sở hữu trí tuệ và trích dẫn",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Về mặt bản chất, dữ liệu đầu ra của AI là sự tổng hợp và dự đoán từ hàng triệu tài liệu có sẵn trên mạng internet. Việc sao chép trực tiếp câu chữ của AI không chỉ vi phạm liêm chính với nhà trường mà còn là hành vi \"đạo văn gián tiếp\" các tác giả gốc mà AI đã thu thập dữ liệu trái phép để huấn luyện. Hơn thế nữa, AI không được công nhận là một thực thể pháp lý nên không thể sở hữu bản quyền hay đứng tên tác giả. Do đó, sinh viên phải nắm vững cách trích dẫn nguồn công nghệ này một cách chuẩn xác theo quy định học thuật hiện hành.",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "3. Tác động đến sự phát triển năng lực cá nhân của sinh viên VNU",
+        "style": "Heading 3",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Khi để máy móc \"tóm tắt hộ\" mọi cuốn sách, giải quyết hộ mọi bài tập logic, sinh viên sẽ dần đánh mất kỹ năng phân tích sâu, năng lực đọc hiểu văn bản dài và tư duy phản biện đa chiều. Một bài viết do AI tạo sinh viết 100% thường sáo rỗng, trung lập, thiếu đi trải nghiệm thực tế cá nhân, sự thấu cảm xã hội và chiều sâu nhân văn vốn có của thế hệ trẻ.",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "IV. BỘ NGUYÊN TẮC CÁ NHÂN VỀ SỬ DỤNG AI CÓ TRÁCH NHIỆM",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nhằm giữ vững tôn chỉ tự tôn học thuật của sinh viên Đại học Quốc gia Hà Nội, tôi tự cam kết tuân thủ 6 Nguyên tắc vàng sau đây:",
+        "style": "normal",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nguyên tắc \"Tư duy trước, Công nghệ sau\": Luôn tự mình nghiên cứu chủ đề, động não tìm ý tưởng chính trước khi mở bất kỳ ứng dụng AI nào. AI chỉ là người phản biện ý tưởng, không phải người khởi xướng.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nguyên tắc \"Kiểm chứng kép\" (Double-Check): Không bao giờ tin tưởng hoàn toàn vào dữ liệu, số liệu hoặc trích dẫn do AI cung cấp. Mọi thông tin đều bắt buộc phải đối chiếu lại với các nguồn thư viện, cổng thông tin nghiên cứu uy tín.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nguyên tắc \"Minh bạch tuyệt đối\": Luôn khai báo trung thực, rõ ràng phạm vi sử dụng AI trong tất cả các bài tập, báo cáo gửi lên giảng viên.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nguyên tắc \"Chữ ký cá nhân\": Đảm bảo bài viết nộp đi phải mang phong cách hành văn, tư duy sáng tạo độc bản của chính tôi, không bao giờ sao chép trực tiếp từng khối câu chữ thô từ AI.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nguyên tắc \"Bảo mật dữ liệu học thuật\": Tuyệt đối không đăng tải dữ liệu cá nhân, đề thi bảo mật của VNU hoặc các kết quả nghiên cứu khoa học chưa công bố của nhóm lên các nền tảng AI công cộng.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Nguyên tắc \"Học sâu, Không đối phó\": Sử dụng AI để tìm hiểu sâu về bản chất các khái niệm khó (hỏi \"tại sao\", \"vận hành thế nào\") thay vì chỉ lạm dụng AI để rút ngắn thời gian làm bài hời hợt nhằm mục đích đối phó deadline.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "V. INFOGRAPHIC: SỬ DỤNG AI CÓ TRÁCH NHIỆM TRONG HỌC THUẬT",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "image",
+        "src": "/assets/assignments/bai-6/04.png",
+        "width": 768,
+        "height": 1376,
+        "alt": "Minh chứng Sử dụng AI có trách nhiệm trong học tập và nghiên cứu - ảnh 4"
+      },
+      {
+        "type": "paragraph",
+        "text": "VI. TÀI LIỆU THAM KHẢO",
+        "style": "Heading 2",
+        "isList": false,
+        "level": null,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Đại học Quốc gia Hà Nội. (2024). Hướng dẫn thực hiện liêm chính học thuật trong nghiên cứu và đào tạo tại VNU. Ban Khoa học Công nghệ.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "American Psychological Association. (2020). Publication manual of the American Psychological Association (7th ed.). https://doi.org/10.1037/0000165-000",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      },
+      {
+        "type": "paragraph",
+        "text": "Bộ Thông tin và Truyền thông Việt Nam. (2025). Báo cáo thực trạng và định hướng phát triển nguồn nhân lực công nghệ số Việt Nam. NXB Thông tin và Truyền thông.",
+        "style": "normal",
+        "isList": true,
+        "level": 0,
+        "alignment": null
+      }
+    ],
+    "imageCount": 4,
+    "available": true
+  }
+]

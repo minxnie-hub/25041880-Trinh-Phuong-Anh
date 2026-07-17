@@ -1,0 +1,34 @@
+{
+  "name": "Trình Phương Anh",
+  "studentId": "25041880",
+  "className": "VNU1001_E252059",
+  "faculty": "Khoa Ngôn Ngữ và Văn Hóa Đức, Trường Đại học Ngoại Ngữ",
+  "introduction": "Chào mừng thầy cô và các bạn đến với không gian lưu trữ học tập của mình. Portfolio này ghi lại hành trình từ những bước đầu làm quen với các khái niệm công nghệ, cho đến cách mình tư duy và ứng dụng trí tuệ nhân tạo để giải quyết các bài toán thực tế trong ngành ngôn ngữ của mình. Đây là minh chứng cho sự chủ động đổi mới và thích nghi của một thế hệ sinh viên ULIS trong kỷ nguyên số.",
+  "interests": [
+    "chụp ảnh film",
+    "thích tìm hiểu về công nghệ và trí tuệ nhân tạo",
+    "học thêm những kĩ năng mới"
+  ],
+  "goals": [
+    "Từng bước làm chủ phương pháp tự học trong môi trường đại học",
+    "Sử dụng công nghệ số như một người bạn đồng hành để nâng cao hiệu suất học tập",
+    "Hình thành tư duy số và đạo đức trong sử dụng trí tuệ nhân tạo"
+  ],
+  "future": "Là sinh viên năm đầu, định hướng của mình là tập trung tích lũy kiến thức và từng bước hình thành tư duy số. Mình muốn học cách làm chủ công nghệ, biến AI thành một công cụ hỗ trợ đắc lực thay vì phụ thuộc vào nó, từ đó kết hợp hài hòa giữa việc học ngôn ngữ với các xu hướng công nghệ mới. Trong các năm học tới, mình cũng hướng tới việc tham gia thêm các hoạt động ngoại khóa để bản thân trở nên năng động, tự tin và nhạy bén hơn với thời đại số.",
+  "quote": "Der Mensch muss die Maschine kontrollieren, không phải ngược lại.",
+  "quoteMeaning": "Con người phải làm chủ máy móc, chứ không phải ngược lại.",
+  "email": "tpanh1508@gmail.com",
+  "phone": "0945495413",
+  "address": "144 Xuân Thủy - Cầu Giấy",
+  "school": "ULIS - VNU",
+  "palette": [
+    "#F48FB1",
+    "#F06292",
+    "#EC407A",
+    "#E91E63",
+    "#D81B60",
+    "#C2185B",
+    "#AD1457",
+    "#880E4F"
+  ]
+}
